@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ram-Ming: a free RAM guard for Windows 10 and 11</title>
+<meta name="description" content="Idle apps hog your RAM. Ram them. A free, open source RAM guard for Windows 10 and 11, by ATLAS-XV.">
+<meta name="theme-color" content="#0D1115">
+<link rel="canonical" href="https://ram-ming.github.io/ram-ming/">
+<link rel="icon" type="image/png" href="../logo-64.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ram-Ming">
+<meta property="og:description" content="Idle apps hog your RAM. Ram them. A free, open source RAM guard for Windows 10 and 11.">
+<meta property="og:url" content="https://ram-ming.github.io/ram-ming/">
+<meta property="og:image" content="https://ram-ming.github.io/social.png">
+<meta property="og:image:alt" content="The Ram-Ming logo, two warships colliding, next to the words: Idle apps hog your RAM. Ram them.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="ram">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <img src="../mark.svg" width="52" height="52" alt="">
+      <span><b class="steel">ATLAS-XV</b><small>Free apps for Windows, beta</small></span>
+    </a>
+    <nav class="apps steel" aria-label="Apps">
+      <a class="ram chamfer" href="./" aria-current="page"><img src="../logo-64.png" width="34" height="34" alt="">Ram-Ming</a>
+      <a class="sys chamfer" href="../sys-torming/"><img src="../storm.svg" width="34" height="34" alt="">Sys-Torming</a>
+    </nav>
+    <a class="source" href="https://github.com/ATLAS-XV/Ram-Ming">Source code</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Idle apps hog your RAM. <span>Ram them.</span></h1>
+        <p class="lede">When free RAM gets low, <span class="nb">Ram-Ming</span> asks Windows to compress the memory of apps you are not using. They stay open, and what you are doing now gets the room.</p>
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest/download/Ram-Ming-Setup.exe">
+          <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+          <span><b class="steel">Download Ram-Ming</b><span>Installer for Windows 10 and 11, free beta</span></span>
+        </a>
+        <p class="fine">For Windows 11, or Windows 10 version 22H2, on a 64-bit PC. Needs no administrator. <a href="#install">Read this before you install</a>.</p>
+      </div>
+
+      <div class="demo" data-demo="ram">
+        <div class="gauge">
+          <span class="num steel">0.9</span>
+          <span class="unit"><b class="steel">GB FREE</b><small>of 8.0 GB</small></span>
+          <p class="state" role="status"><b class="st">RAM is tight</b><span class="sub">5 idle apps hold 2.4 GB</span></p>
+        </div>
+        <div class="map" role="img" aria-label="Sample map of 8 GB of RAM: each app is a plate as large as the memory it holds. Idle apps are blue, apps in use are orange."></div>
+        <div class="under">
+          <button class="btn chamfer go" type="button" data-mode="go"><span><b class="steel bt">Ram it</b><span class="bs">Hit 5 idle apps now</span></span></button>
+          <ul class="key">
+            <li style="--c:var(--fire)">In use</li>
+            <li style="--c:var(--cooling)">Cooling</li>
+            <li style="--c:var(--idle)">Idle</li>
+            <li style="--c:var(--packed)">Packed</li>
+            <li class="note">A demo with sample apps. It does not touch your PC.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="band" id="choose">
+    <div class="wrap">
+      <h2>You decide what happens to each app</h2>
+      <p class="lede"><span class="nb">Ram-Ming</span> does nothing by itself until you turn it on. After that it sits next to the clock, and follows the choice you made for every app.</p>
+      <ul class="modes">
+        <li class="chamfer" style="--c:var(--idle)"><h3>Compress only</h3><p>The app stays open and its memory gets packed when RAM is tight. It may need a moment when you return to it.</p></li>
+        <li class="chamfer" style="--c:var(--fire)"><h3>May close</h3><p>For apps that sit forgotten in the background. <span class="nb">Ram-Ming</span> cannot see unsaved work, so allow only what you can do without.</p></li>
+        <li class="chamfer" style="--c:var(--cooling)"><h3>Never touch</h3><p><span class="nb">Ram-Ming</span> leaves it alone. Choose this for games and apps with rules about programs that act on them.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>What it leaves alone</h2>
+        <ul class="plain">
+          <li>The app you are using</li>
+          <li>Apps it sees playing sound, downloading or working in the background</li>
+          <li>Running games, also those without a launcher</li>
+          <li>Hardware software, and Windows itself. Only its Start menu, search and Settings are compressed while you do not use them</li>
+          <li>The security, anti-cheat and accessibility apps it knows</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it cannot do</h2>
+        <ul class="plain">
+          <li>Add memory, or make your processor faster</li>
+          <li>Help much when you have plenty of free RAM. You will notice little or no difference</li>
+          <li>Free the full size of an app. Packed memory still takes some space</li>
+          <li>Know whether an app has unsaved work. Save often</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="shot">
+    <div class="wrap">
+      <figure>
+        <img src="../main.png" width="1600" height="1000" loading="lazy" alt="The Ram-Ming window: free RAM and its last hour on the left, a map of all RAM on the right, and a list of apps with a choice for each one.">
+        <figcaption>The <span class="nb">Ram-Ming</span> window, shown with sample apps.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="install">
+    <div class="wrap split">
+      <div>
+        <h2>Windows may warn you. Check the file first</h2>
+        <p class="lede"><span class="nb">Ram-Ming</span> has no paid signature, so Windows may say that it does not know the app. Do not just click the warning away.</p>
+        <p class="fine">On a PC with Smart App Control switched on, Windows may block it completely. Please leave that protection on.</p>
+      </div>
+      <ol class="steps">
+        <li>Download <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest/download/Ram-Ming-Setup.exe">Ram-Ming-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+          <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Ram-Ming-Setup.exe"</pre></li>
+        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest">the release page</a>. If the two differ, delete the file.</li>
+        <li>If they match and you trust the source, open the file and choose Install. You find <span class="nb">Ram-Ming</span> in the Start menu.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="end">
+    <div class="wrap">
+      <img class="logo" src="../logo-600.jpg" width="300" height="310" loading="lazy" alt="The Ram-Ming logo: a warship rams another ship at sea.">
+      <h2>Free, and the code is open</h2>
+      <p class="lede">The app makes no connection to the internet and sends nothing to anyone.</p>
+      <a class="btn chamfer" href="https://github.com/ATLAS-XV/Ram-Ming"><span><b class="steel">See it on GitHub</b><span>MIT licence, C#</span></span></a>
+    </div>
+  </section>
+
+  <section class="other">
+    <div class="wrap">
+      <a class="sys chamfer" href="../sys-torming/"><img src="../storm.svg" width="76" height="76" alt=""><span><b class="steel">Want more than RAM? See Sys-Torming</b>It shows your watts, holds apps to your limits and puts your game first. The two work together.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://github.com/ATLAS-XV/Ram-Ming/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Ram-Ming/blob/main/src/privacy.txt">Privacy of the app</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Ram-Ming/blob/main/src/terms.txt">Terms</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Ram-Ming/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Ram-Ming/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Ram-Ming</span> is a hobby project by ATLAS-XV and a beta. It comes as is, without warranty. It is not from Microsoft and not approved by it. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
+  </div>
+</footer>
+
+<script src="../demo.js"></script>
+</body>
+</html>
