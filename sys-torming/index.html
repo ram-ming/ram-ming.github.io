@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sys-Torming: watts, limits and priority for Windows 10 and 11</title>
+<meta name="description" content="See how much electricity your PC uses, set limits for each app, put your game first and delete apps completely. Free and open source, for Windows 10 and 11, by ATLAS-XV. A beta.">
+<meta name="theme-color" content="#0D1115">
+<link rel="canonical" href="https://ram-ming.github.io/sys-torming/">
+<link rel="icon" type="image/svg+xml" href="../storm.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sys-Torming">
+<meta property="og:description" content="See every watt. Rule every app. A free, open source app for Windows 10 and 11.">
+<meta property="og:url" content="https://ram-ming.github.io/sys-torming/">
+<meta property="og:image" content="https://ram-ming.github.io/sys-torming/social.png">
+<meta property="og:image:alt" content="The Sys-Torming logo, a storm cloud with lightning, next to the words: See every watt. Rule every app.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="sys">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <img src="../mark.svg" width="52" height="52" alt="">
+      <span><b class="steel">ATLAS-XV</b><small>Free apps for Windows, beta</small></span>
+    </a>
+    <nav class="apps steel" aria-label="Apps">
+      <a class="ram chamfer" href="../ram-ming/"><img src="../logo-64.png" width="34" height="34" alt="">Ram-Ming</a>
+      <a class="sys chamfer" href="./" aria-current="page"><img src="../storm.svg" width="34" height="34" alt="">Sys-Torming</a>
+    </nav>
+    <a class="source" href="https://github.com/ATLAS-XV/Sys-Torming">Source code</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>See every watt. <span>Rule every app.</span></h1>
+        <p class="lede"><span class="nb">Sys-Torming</span> shows how much electricity your PC uses right now, and which app uses it. Give one app priority, and those in the background make way.</p>
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.2.0/Sys-Torming-Setup.exe">
+          <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+          <span><b class="steel">Download Sys-Torming</b><span>Installer for Windows 10 and 11, free beta</span></span>
+        </a>
+        <p class="fine">For Windows 11, or Windows 10 version 1903 or later, on a 64-bit PC. Installing needs no administrator. <a href="#before">Read this before you use it</a>.</p>
+      </div>
+
+      <div class="demo" data-demo="watt">
+        <div class="gauge">
+          <span class="num steel">99</span>
+          <span class="unit"><b class="steel">WATTS NOW</b><small>from the wall</small></span>
+          <p class="state" role="status"><b class="st">Every app takes what it wants</b><span class="sub">Choose an app on the map</span></p>
+        </div>
+        <div class="map" role="group" aria-label="Sample map of watts: each app is a plate as large as the power it uses. Choose the app that goes first."></div>
+        <div class="under">
+          <button class="btn chamfer go" type="button" data-mode="go"><span><b class="steel bt">Priority</b><span class="bs">For Racing game</span></span></button>
+          <ul class="key">
+            <li style="--c:var(--volt)">More watts, brighter</li>
+            <li class="bar" style="--c:var(--idle)">Makes way</li>
+            <li class="note">A demo with sample apps and made-up numbers. It does not touch your PC.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="band" id="choose">
+    <div class="wrap">
+      <h2>You set the rules for every app</h2>
+      <p class="lede">It sits next to the clock and keeps to what you chose. You can change or lift every limit at any time.</p>
+      <ul class="modes">
+        <li class="chamfer"><h3>Watts and costs</h3><p>What the PC uses now, and the kWh and money of today, this month and earlier. Per part and per app. What is an estimate is marked with ≈.</p></li>
+        <li class="chamfer"><h3>Limits</h3><p>Processor from 1%, RAM from 100 MB, internet from 100 KB/s or off. The app becomes slower and stays open. Windows has no exact limit for graphics: there an app can let the others go first, or start on the power-saving card.</p></li>
+        <li class="chamfer"><h3>Priority</h3><p>Choose an app and press Priority. It remembers your choice. With Game mode on, this happens by itself when you play.</p></li>
+        <li class="chamfer"><h3>Uninstall manager</h3><p>Deletes an app with its folders, settings, registry entries, services, scheduled tasks and shortcuts, also when the app resists.</p></li>
+        <li class="chamfer"><h3>Crash protection</h3><p>When an app fills the RAM until the PC is about to hang, <span class="nb">Sys-Torming</span> brakes that app, and closes it if that is not enough. It closes a game only at the very last moment.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <figure>
+        <img src="main.png" width="1500" height="950" loading="lazy" alt="The Sys-Torming window: 99 watts now, watts per part and per app, the last hour as a line, and a list of apps with their limits.">
+        <figcaption>The <span class="nb">Sys-Torming</span> window, shown with sample apps.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="shot">
+    <div class="wrap split">
+      <div>
+        <h2>What it leaves alone</h2>
+        <ul class="plain">
+          <li>Games. They are never held back, and the others make way for them</li>
+          <li>With priority: the app in front of you, and apps that play sound</li>
+          <li>Windows itself, and the drivers, security, anti-cheat and accessibility programs it knows</li>
+          <li>Freeing RAM, while <a href="../ram-ming/"><span class="nb">Ram-Ming</span></a> runs. Without it, <span class="nb">Sys-Torming</span> can do that too, if you switch it on</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it cannot do</h2>
+        <ul class="plain">
+          <li>Promise a number of frames, a ping or a saving</li>
+          <li>Measure every part. Screen, board, disks and power supply are estimates, and not fit for billing</li>
+          <li>Prevent every freeze, nor a blue screen or a restart caused by drivers, broken hardware, heat or power</li>
+          <li>Bring back an app or a file that it deleted</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split wide">
+      <div>
+        <h2>You see the list before anything goes</h2>
+        <p class="lede">Nothing is deleted until you choose Delete for good. What Windows or other apps need stays. Security programs and drivers that it knows go only through their own uninstaller.</p>
+      </div>
+      <figure>
+        <img src="delete.png" width="1500" height="950" loading="lazy" alt="The Uninstall manager lists the folders, registry entries, service, scheduled task and shortcut that go with a sample app, with the buttons Delete for good and Cancel.">
+        <figcaption>The list for a sample app.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="warn" id="before">
+    <div class="wrap split">
+      <div>
+        <h2>Read this before you use it</h2>
+        <p class="lede">This is a beta and can contain mistakes. It comes without any warranty, and you use it at your own risk. Keep copies of everything that matters to you.</p>
+        <p>So far it has been tried on one PC: a laptop with Windows 11, an Intel processor and an NVIDIA card. The <a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/src/terms.en.txt">terms</a> have the full text, and it does nothing until you accept them.</p>
+      </div>
+      <ul class="plain" style="margin-top:0">
+        <li><b>Deleting cannot be undone.</b> The folders of the app go too, with projects or files that you keep in them. Read the whole list first.</li>
+        <li><b>Crash protection can close an app without asking.</b> What you did not save in it is lost. You can switch it off in Settings.</li>
+        <li><b>An app that you hold back</b> can become slow, disconnect or report errors. Do not do it during a call, a recording, a backup or an update.</li>
+        <li><b>Other apps and games</b> can have their own rules about programs that act on them. Check those rules.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap split">
+      <div>
+        <h2>Windows may warn you. Check the file first</h2>
+        <p class="lede"><span class="nb">Sys-Torming</span> has no paid signature, so Windows may say that it does not know the app. Do not just click the warning away.</p>
+        <p class="fine">On a PC with Smart App Control switched on, Windows may block it completely. Please leave that protection on.</p>
+      </div>
+      <ol class="steps">
+        <li>Download <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.2.0/Sys-Torming-Setup.exe">Sys-Torming-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+          <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre></li>
+        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.2.0">the release page</a>. If the two differ, delete the file.</li>
+        <li>If they match and you trust the source, open the file and choose Install. You find <span class="nb">Sys-Torming</span> in the Start menu.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="end band">
+    <div class="wrap">
+      <img class="logo" src="../storm.svg" width="220" height="220" loading="lazy" alt="The Sys-Torming logo: a storm cloud with lightning." style="max-width:220px">
+      <h2>Free, and the code is open</h2>
+      <p class="lede">The app makes no connection to the internet and sends nothing to anyone.</p>
+      <a class="btn chamfer" href="https://github.com/ATLAS-XV/Sys-Torming"><span><b class="steel">See it on GitHub</b><span>MIT licence, C#</span></span></a>
+    </div>
+  </section>
+
+  <section class="other band">
+    <div class="wrap">
+      <a class="ram chamfer" href="../ram-ming/"><img src="../logo-128.png" width="76" height="79" alt=""><span><b class="steel">Only short of RAM? See Ram-Ming</b>It compresses the memory of apps you are not using, and they stay open. The two work together.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://github.com/ATLAS-XV/Sys-Torming/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/src/privacy.en.txt">Privacy of the app</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/src/terms.en.txt">Terms</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Sys-Torming</span> is a hobby project by ATLAS-XV and a beta. It comes as is, without warranty of any kind. It is not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code was made with the help of AI tools.</p>
+  </div>
+</footer>
+<script src="../demo.js"></script>
+</body>
+</html>
