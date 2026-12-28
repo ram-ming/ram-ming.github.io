@@ -39,7 +39,7 @@
       <div>
         <h1>See every watt. <span>Rule every app.</span></h1>
         <p class="lede"><span class="nb">Sys-Torming</span> shows how much electricity your PC uses right now, and which app uses it. Give one app priority, and those in the background make way.</p>
-        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.0/Sys-Torming-Setup.exe">
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.1/Sys-Torming-Setup.exe">
           <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
           <span><b class="steel">Download Sys-Torming</b><span>Installer for Windows 10 and 11, free beta</span></span>
         </a>
@@ -71,6 +71,7 @@
       <p class="lede">It sits next to the clock and keeps to what you chose. You can change or lift every limit at any time.</p>
       <ul class="modes">
         <li class="chamfer"><h3>Watts and costs</h3><p>What the PC uses now, and the kWh and money of today, this month and earlier. Per part and per app. What is an estimate is marked with ≈.</p></li>
+        <li class="chamfer"><h3>Temperatures</h3><p>How warm the graphics card and the disks are, with the lowest and highest, and a history of up to 12 months. The processor too, if you want: see <a href="#before">what that needs</a>.</p></li>
         <li class="chamfer"><h3>Limits</h3><p>Processor from 1%, RAM from 100 MB, internet from 100 KB/s or off. The app becomes slower and stays open. Windows has no exact limit for graphics: there an app can let the others go first, or start on the power-saving card.</p></li>
         <li class="chamfer"><h3>Priority</h3><p>Choose an app and press Priority. It remembers your choice. With Game mode on, this happens by itself when you play.</p></li>
         <li class="chamfer"><h3>Uninstall manager</h3><p>Deletes an app with its folders, settings, registry entries, services, scheduled tasks and shortcuts, also when the app resists.</p></li>
@@ -82,8 +83,21 @@
   <section>
     <div class="wrap">
       <figure>
-        <img src="main.png" width="1500" height="950" loading="lazy" alt="The Sys-Torming window: 99 watts now, watts per part and per app, the last hour as a line, and a list of apps with their limits.">
+        <img src="main.png" width="1200" height="760" loading="lazy" alt="The Sys-Torming window: 99 watts now, watts per part and per app, the last hour as a line, and a list of apps with their limits.">
         <figcaption>The <span class="nb">Sys-Torming</span> window, shown with sample apps.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap split wide">
+      <div>
+        <h2>See how warm a game made it</h2>
+        <p class="lede">When you close a game, <span class="nb">Sys-Torming</span> tells you how warm things got. It keeps this for each game, and for each time the PC was on.</p>
+      </div>
+      <figure>
+        <img src="heat.png" width="1200" height="760" loading="lazy" alt="The Temperatures page: the processor hour by hour, and next to it the temperature now, the lowest and the highest of the processor, the graphics card and two disks.">
+        <figcaption>Temperatures of the last 24 hours, shown with sample numbers.</figcaption>
       </figure>
     </div>
   </section>
@@ -106,6 +120,7 @@
           <li>Measure every part. Screen, board, disks and power supply are estimates, and not fit for billing</li>
           <li>Prevent every freeze, nor a blue screen or a restart caused by drivers, broken hardware, heat or power</li>
           <li>Bring back an app or a file that it deleted</li>
+          <li>Hold connections that an app opened before you set its internet limit. The app needs a restart for that</li>
         </ul>
       </div>
     </div>
@@ -129,12 +144,13 @@
       <div>
         <h2>Read this before you use it</h2>
         <p class="lede">This is a beta and can contain mistakes. It comes without any warranty, and you use it at your own risk. Keep copies of everything that matters to you.</p>
-        <p>So far it has been tried on one PC: a laptop with Windows 11, an Intel processor and an NVIDIA card. The <a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/src/terms.en.txt">terms</a> have the full text, and it does nothing until you accept them.</p>
+        <p>So far it has been tried on two PCs: a laptop with Windows 11, an Intel processor and an NVIDIA card, and a desktop with Windows 10, an AMD Ryzen and a Radeon. The temperature of the processor has been tried only on that Ryzen. The <a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/src/terms.en.txt">terms</a> have the full text, and it does nothing until you accept them.</p>
       </div>
       <ul class="plain" style="margin-top:0">
         <li><b>Deleting cannot be undone.</b> The folders of the app go too, with projects or files that you keep in them. Read the whole list first.</li>
         <li><b>Crash protection can close an app without asking.</b> What you did not save in it is lost. You can switch it off in Settings.</li>
         <li><b>An app that you hold back</b> can become slow, disconnect or report errors. Do not do it during a call, a recording, a backup or an update.</li>
+        <li><b>The temperature of the processor</b> is off until you switch it on. It needs the free driver <a href="https://pawnio.eu">PawnIO</a>, which you install yourself, and Windows asks you for permission each time <span class="nb">Sys-Torming</span> opens. Some anti-cheat programs do not allow this driver, such as the one of FACEIT.</li>
         <li><b>Other apps and games</b> can have their own rules about programs that act on them. Check those rules.</li>
       </ul>
     </div>
@@ -148,9 +164,9 @@
         <p class="fine">On a PC with Smart App Control switched on, Windows may block it completely. Please leave that protection on.</p>
       </div>
       <ol class="steps">
-        <li>Download <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.0/Sys-Torming-Setup.exe">Sys-Torming-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+        <li>Download <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.1/Sys-Torming-Setup.exe">Sys-Torming-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
           <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre></li>
-        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.5.0">the release page</a>. If the two differ, delete the file.</li>
+        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.5.1">the release page</a>. If the two differ, delete the file.</li>
         <li>If they match and you trust the source, open the file and choose Install. You find <span class="nb">Sys-Torming</span> in the Start menu.</li>
       </ol>
     </div>

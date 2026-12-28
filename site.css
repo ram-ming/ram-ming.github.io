@@ -205,7 +205,7 @@ footer ul{display:flex;flex-wrap:wrap;gap:6px 24px;margin:0;padding:0;list-style
 footer li:first-child:not(:has(a)){color:var(--foam);font-weight:600;min-width:92px}
 footer p{margin:0;max-width:62em}
 
-@media (max-width:1080px){
+@media (max-width:1140px){
   .hero .wrap{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:960px){

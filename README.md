@@ -9,4 +9,4 @@ https://ram-ming.github.io/
 | `site.css` | The look they share. `.ram` is orange, `.sys` is yellow, `.rec` is red |
 | `demo.js` | The live demos, with sample apps |
 
-**After a new version of Sys-Torming:** its releases are pre-releases, which GitHub leaves out of `releases/latest`. So its links name the version. Replace `v1.5.0` in `index.html` and `sys-torming/index.html`. The links of Ram-Ming and Rec-Koning follow the newest version by themselves.
+**After a new version of Sys-Torming:** its releases are pre-releases, which GitHub leaves out of `releases/latest`. So its links name the version. Replace `v1.5.1` in `index.html` and `sys-torming/index.html`. The links of Ram-Ming and Rec-Koning follow the newest version by themselves.

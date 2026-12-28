@@ -44,7 +44,7 @@
             <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
             <span><b class="steel">Download Ram-Ming</b><span>Installer, free beta</span></span>
           </a>
-          <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.0/Sys-Torming-Setup.exe">
+          <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.1/Sys-Torming-Setup.exe">
             <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
             <span><b class="steel">Download Sys-Torming</b><span>Installer, free beta</span></span>
           </a>
@@ -145,7 +145,7 @@
         </div>
         <div class="body">
           <ul class="plain">
-            <li>Shows watts now, and kWh and money per day and month</li>
+            <li>Shows watts now, kWh and money per day and month, and temperatures</li>
             <li>Holds an app to your limits: processor, RAM, internet</li>
             <li>Puts your game first, and the rest makes way</li>
             <li>Deletes apps with what they leave behind, and steps in when an app is about to hang your PC</li>
@@ -179,7 +179,7 @@
         <p class="lede">While <span class="nb">Ram-Ming</span> runs, <span class="nb">Sys-Torming</span> leaves freeing RAM to it and takes care of watts, limits and priority. Neither needs the other.</p>
       </div>
       <figure>
-        <img src="sys-torming/main.png" width="1500" height="950" loading="lazy" alt="The Sys-Torming window. At the top, next to the RAM, it says: Ram-Ming takes care of it.">
+        <img src="sys-torming/main.png" width="1200" height="760" loading="lazy" alt="The Sys-Torming window. At the top, next to the RAM, it says: Ram-Ming takes care of it.">
         <figcaption><span class="nb">Sys-Torming</span> next to <span class="nb">Ram-Ming</span>. Its RAM line says who takes care of it. The apps are samples.</figcaption>
       </figure>
     </div>
@@ -197,6 +197,7 @@
           <tr><th scope="row">Closes forgotten apps that you allow</th><td class="ram"><b>Yes</b></td><td class="no">No</td></tr>
           <tr><th scope="row">A switch for what opens with Windows</th><td class="ram"><b>Yes</b></td><td class="no">No</td></tr>
           <tr><th scope="row">Watts, kWh and what they cost</th><td class="no">No</td><td class="sys"><b>Yes</b></td></tr>
+          <tr><th scope="row">Temperatures, and how warm a game made them</th><td class="no">No</td><td class="sys"><b>Yes</b></td></tr>
           <tr><th scope="row">Limits for processor, RAM and internet</th><td class="no">No</td><td class="sys"><b>Yes</b></td></tr>
           <tr><th scope="row">Your game or app goes first</th><td class="no">No</td><td class="sys"><b>Yes</b></td></tr>
           <tr><th scope="row">Deletes an app with what it leaves behind</th><td class="no">No</td><td class="sys"><b>Yes</b></td></tr>
@@ -228,7 +229,7 @@
             <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Ram-Ming-Setup.exe"</pre>
             <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre>
             <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Rec-Koning.exe"</pre></li>
-          <li>Compare it with the SHA-256 on the release page of <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest"><span class="nb">Ram-Ming</span></a>, <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.5.0"><span class="nb">Sys-Torming</span></a> or <a href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest"><span class="nb">Rec-Koning</span></a>. If the two differ, delete the file.</li>
+          <li>Compare it with the SHA-256 on the release page of <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest"><span class="nb">Ram-Ming</span></a>, <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.5.1"><span class="nb">Sys-Torming</span></a> or <a href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest"><span class="nb">Rec-Koning</span></a>. If the two differ, delete the file.</li>
           <li>If they match and you trust the source, open the file and choose Install. You find the app in the Start menu. <span class="nb">Rec-Koning</span> has nothing to install: it opens at once.</li>
         </ol>
         <p class="fine">On a PC with Smart App Control switched on, Windows may block them completely. Please leave that protection on.</p>
