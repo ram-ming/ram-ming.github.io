@@ -1,4 +1,4 @@
-// The two live maps. Sample apps only: nothing here looks at the visitor's PC.
+// The live demos. Sample apps only: nothing here looks at the visitor's PC.
 (() => {
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const pause = ms => new Promise(r => setTimeout(r, ms));
@@ -222,12 +222,81 @@
         go(!on); tell();
       });
       draw();
+    },
+
+    // Rec-Koning: choose lanes, press Record, and only those turn red.
+    rec(root) {
+      const box = root.querySelector('.lanes'), btn = root.querySelector('.go'), num = root.querySelector('.num'), say = teller(root);
+      const BAR = 3, STEP = 5, bump = (t,f,p) => Math.pow(Math.abs(Math.sin(t*f)), p);
+      const apps = [
+        {n:'Music', d:'Playing', on:true, f:t => .25 + .5*bump(t,2.1,6) + .2*bump(t,5.3,3)},
+        {n:'Racing game', d:'Lap 3 of 5', f:t => .35 + .4*bump(t,.9,1)*bump(t,7,1) + .15*bump(t,.31,2)},
+        {n:'Voice chat', d:'Friends', on:true, f:t => Math.sin(t*.8) > -.2 ? .15 + .7*bump(t,5.3,1)*bump(t,1.7,1) : 0},
+        {n:'Notifications', d:'Now and then', f:t => t%6 > 5.2 ? .8*bump(t,9,1) : 0}];
+      const colour = getComputedStyle(root).getPropertyValue('--main').trim() || '#FF4053';
+      let live = false, tick = 0, since = 0, shown = false;
+
+      apps.forEach(a => {
+        const e = a.e = document.createElement('button');
+        e.type = 'button'; e.className = 'lane chamfer';
+        e.innerHTML = '<span><b class="steel"></b><span></span></span><canvas aria-hidden="true"></canvas>';
+        e.querySelector('b').textContent = a.n; e.querySelector('span span').textContent = a.d;
+        a.c = e.querySelector('canvas'); a.past = [];
+        for (let i = 160; i > 0; i--) a.past.push([a.f(50 - i*.1), 0]);
+        e.addEventListener('click', () => { a.on = !a.on; tell(); draw(); });
+        box.append(e);
+      });
+      const chosen = () => apps.filter(a => a.on), names = () => chosen().map(a => a.n).join(', ');
+      const files = n => n === 1 ? '1 file' : n + ' files';
+
+      function draw() {
+        apps.forEach(a => {
+          const c = a.c, k = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight, g = c.getContext('2d');
+          if (!w) return;
+          if (c.width !== Math.round(w*k) || c.height !== Math.round(h*k)) { c.width = Math.round(w*k); c.height = Math.round(h*k); }
+          g.setTransform(k,0,0,k,0,0); g.clearRect(0,0,w,h);
+          for (let i = a.past.length-1, x = w-BAR; i >= 0 && x >= 0; i--, x -= STEP) {
+            const [v, red] = a.past[i], tall = Math.max(2, v*(h-22));
+            g.fillStyle = red ? colour : a.on ? '#9AA8B5' : '#5A6875';
+            g.fillRect(x, (h-tall)/2, BAR, tall);
+          }
+        });
+      }
+
+      function tell(saved) {
+        apps.forEach(a => { a.e.setAttribute('aria-pressed', !!a.on); a.e.disabled = live; });
+        box.classList.toggle('live', live);
+        const n = chosen().length;
+        btn.disabled = !n;
+        if (live) say('Recording', 'Only: ' + names(), 'Stop', 'And save ' + files(n), 'go');
+        else if (saved) say('Saved', names() + ': ' + files(n) + ', the rest stayed out', 'Record', n + (n === 1 ? ' app, ' : ' apps, ') + files(n), 'go');
+        else say('Ready', n ? 'Will record only: ' + names() : 'Choose a lane first', 'Record', n ? n + (n === 1 ? ' app, ' : ' apps, ') + files(n) : 'Nothing chosen', 'go');
+      }
+
+      btn.addEventListener('click', () => {
+        live = !live; since = tick;
+        if (live) num.textContent = '00:00';
+        // Without motion the lanes stand still, so the chosen ones turn red at once.
+        if (calm.matches) { apps.forEach(a => a.past.forEach(p => p[1] = live && a.on ? 1 : 0)); draw(); }
+        tell(!live);
+      });
+
+      new IntersectionObserver(l => { shown = l[l.length-1].isIntersecting; if (shown) draw(); }).observe(box);
+      new ResizeObserver(draw).observe(box);
+      setInterval(() => {
+        if (calm.matches || document.hidden || !shown) return;
+        const t = 50 + ++tick*.1;
+        apps.forEach(a => { a.past.push([a.f(t), live && a.on ? 1 : 0]); if (a.past.length > 400) a.past.shift(); });
+        if (live) { const s = Math.floor((tick-since)/10); num.textContent = String(Math.floor(s/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0'); }
+        draw();
+      }, 100);
+      tell(); draw();
     }
   };
 
   document.querySelectorAll('[data-demo]').forEach(r => demos[r.dataset.demo](r));
 
-  // The switch between the two maps on the first page.
+  // The switch between the demos on the first page.
   document.querySelectorAll('.swap').forEach(bar => {
     const tabs = [...bar.children];
     const show = t => tabs.forEach(b => {
@@ -238,7 +307,7 @@
       b.addEventListener('click', () => show(b));
       b.addEventListener('keydown', e => {
         if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-        e.preventDefault(); const t = tabs[(i+1)%2]; show(t); t.focus();
+        e.preventDefault(); const t = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length-1)) % tabs.length]; show(t); t.focus();
       });
     });
   });

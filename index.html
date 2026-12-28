@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ram-Ming and Sys-Torming: free apps for Windows 10 and 11</title>
-<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
+<title>Ram-Ming, Sys-Torming and Rec-Koning: free apps for Windows 10 and 11</title>
+<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Rec-Koning records the sound of the apps you choose, and nothing else. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
 <meta name="theme-color" content="#0D1115">
 <link rel="canonical" href="https://ram-ming.github.io/">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ram-Ming and Sys-Torming">
-<meta property="og:description" content="Your PC, under control. Two free, open source apps for Windows 10 and 11.">
+<meta property="og:title" content="Ram-Ming, Sys-Torming and Rec-Koning">
+<meta property="og:description" content="Your PC, under control. Three free, open source apps for Windows 10 and 11.">
 <meta property="og:url" content="https://ram-ming.github.io/">
-<meta property="og:image" content="https://ram-ming.github.io/social-both.png">
-<meta property="og:image:alt" content="The words: Your PC, under control. Below them the logos of Ram-Ming, two warships colliding, and Sys-Torming, a storm cloud with lightning.">
+<meta property="og:image" content="https://ram-ming.github.io/social-all.png">
+<meta property="og:image:alt" content="The words: Your PC, under control. Below them the logos of Ram-Ming, two warships colliding, Sys-Torming, a storm cloud with lightning, and Rec-Koning, a round recorder sign with sound inside it.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -27,6 +27,7 @@
     <nav class="apps steel" aria-label="Apps">
       <a class="ram chamfer" href="ram-ming/"><img src="logo-64.png" width="34" height="34" alt="">Ram-Ming</a>
       <a class="sys chamfer" href="sys-torming/"><img src="storm.svg" width="34" height="34" alt="">Sys-Torming</a>
+      <a class="rec chamfer" href="rec-koning/"><img src="rec.svg" width="34" height="34" alt="">Rec-Koning</a>
     </nav>
     <a class="source" href="https://github.com/ATLAS-XV">Source code</a>
   </div>
@@ -37,7 +38,7 @@
     <div class="wrap">
       <div>
         <h1>Your PC, under control.</h1>
-        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. Use one of them, or both together.</p>
+        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. <span class="nb">Rec-Koning</span> records the sound of the apps you choose, and nothing else. Use one of them, or all together.</p>
         <div class="pair">
           <a class="btn chamfer ram" href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest/download/Ram-Ming-Setup.exe">
             <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
@@ -47,14 +48,19 @@
             <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
             <span><b class="steel">Download Sys-Torming</b><span>Installer, free beta</span></span>
           </a>
+          <a class="btn chamfer rec" href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest/download/Rec-Koning.exe">
+            <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+            <span><b class="steel">Download Rec-Koning</b><span>One file, free beta</span></span>
+          </a>
         </div>
-        <p class="fine">For Windows 10 and 11 on a 64-bit PC. Installing needs no administrator. <a href="#install">Read this before you install</a>.</p>
+        <p class="fine">For Windows 10 and 11 on a 64-bit PC. None of them needs an administrator to install. <a href="#install">Read this before you install</a>.</p>
       </div>
 
       <div>
         <div class="swap" role="tablist" aria-label="Try the apps">
           <button class="ram chamfer" type="button" role="tab" id="t-ram" aria-controls="d-ram" aria-selected="true"><img src="logo-64.png" width="40" height="40" alt=""><span><b class="steel">Ram-Ming</b>Your RAM</span></button>
           <button class="sys chamfer" type="button" role="tab" id="t-sys" aria-controls="d-sys" aria-selected="false" tabindex="-1"><img src="storm.svg" width="40" height="40" alt=""><span><b class="steel">Sys-Torming</b>Your watts</span></button>
+          <button class="rec chamfer" type="button" role="tab" id="t-rec" aria-controls="d-rec" aria-selected="false" tabindex="-1"><img src="rec.svg" width="40" height="40" alt=""><span><b class="steel">Rec-Koning</b>Your sound</span></button>
         </div>
 
         <div class="demo ram" data-demo="ram" id="d-ram" role="tabpanel" aria-labelledby="t-ram">
@@ -89,6 +95,23 @@
               <li style="--c:var(--volt)">More watts, brighter</li>
               <li class="bar" style="--c:var(--idle)">Makes way</li>
               <li class="note">A demo with sample apps and made-up numbers. It does not touch your PC.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="demo rec" id="d-rec" role="tabpanel" aria-labelledby="t-rec" data-demo="rec" hidden>
+          <div class="gauge">
+            <span class="num steel">00:00</span>
+            <p class="state" role="status"><b class="st">Ready</b><span class="sub">Will record only: Music, Voice chat</span></p>
+          </div>
+          <div class="lanes" role="group" aria-label="Sample apps, each with its sound. Choose the ones to record."></div>
+          <div class="under">
+            <button class="btn chamfer go" type="button" data-mode="go"><span><b class="steel bt">Record</b><span class="bs">2 apps, 2 files</span></span></button>
+            <ul class="key">
+              <li style="--c:var(--siren)">Recorded</li>
+              <li style="--c:var(--mist)">Chosen</li>
+              <li style="--c:var(--cooling)">Stays out</li>
+              <li class="note">A demo with sample apps. It does not listen to your PC.</li>
             </ul>
           </div>
         </div>
@@ -130,6 +153,22 @@
           <a class="more chamfer" href="sys-torming/">More about Sys-Torming</a>
         </div>
       </article>
+      <article class="card rec chamfer">
+        <div class="field">
+          <svg width="300" height="250" viewBox="0 0 300 250" aria-hidden="true"><circle cx="196" cy="92" r="78" fill="#1C0307"/><path fill="#FF4053" d="M144 76h14v32h-14zM166 58h14v68h-14zM188 40h16v104h-16zM212 58h14v68h-14zM234 76h14v32h-14z"/></svg>
+          <h2>Rec-Koning</h2>
+          <p>Pick an app. Record only that.</p>
+        </div>
+        <div class="body">
+          <ul class="plain">
+            <li>Records the sound of one app. Everything else stays out</li>
+            <li>Several apps at once, each in its own MP3 or all in one</li>
+            <li>Or the whole PC, on every playback device</li>
+            <li>Tells you while it records when an app makes no sound</li>
+          </ul>
+          <a class="more chamfer" href="rec-koning/">More about Rec-Koning</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -148,8 +187,8 @@
 
   <section class="band" id="which">
     <div class="wrap">
-      <h2>Which one do you need?</h2>
-      <p class="lede">Only short of RAM? Take <span class="nb">Ram-Ming</span>. Want a say in what every app may use? Take <span class="nb">Sys-Torming</span>.</p>
+      <h2>Ram-Ming or Sys-Torming?</h2>
+      <p class="lede">Only short of RAM? Take <span class="nb">Ram-Ming</span>. Want a say in what every app may use? Take <span class="nb">Sys-Torming</span>. <span class="nb">Rec-Koning</span> does something else, and gets along with both: it records sound.</p>
       <table class="versus">
         <colgroup><col><col><col></colgroup>
         <thead><tr><td style="border:0"></td><th scope="col" class="ram steel">Ram-Ming</th><th scope="col" class="sys steel">Sys-Torming</th></tr></thead>
@@ -172,23 +211,25 @@
     <div class="wrap split">
       <div>
         <h2>Read this before you install</h2>
-        <p class="lede">Both apps are betas and can contain mistakes. They come without any warranty, and you use them at your own risk. Keep copies of everything that matters to you.</p>
+        <p class="lede">All of these apps are betas and can contain mistakes. They come without any warranty, and you use them at your own risk. Keep copies of everything that matters to you.</p>
         <ul class="plain">
           <li><span class="nb">Ram-Ming</span> cannot see unsaved work. Let it close only apps you can do without.</li>
           <li>What <span class="nb">Sys-Torming</span> deletes cannot be brought back, and files that you keep in the folders of that app go too. Read the whole list first.</li>
           <li>The crash protection of <span class="nb">Sys-Torming</span> can close an app without asking. What you did not save in it is lost. You can switch it off in Settings.</li>
           <li>Other apps and games can have their own rules about programs that act on them. Check those rules.</li>
+          <li>With <span class="nb">Rec-Koning</span>, ask people before you record them. In many countries the law wants their consent.</li>
         </ul>
       </div>
       <div>
         <h2>Windows may warn you</h2>
         <p class="lede">The apps have no paid signature, so Windows may say that it does not know them. Do not just click the warning away. Check the file first.</p>
         <ol class="steps">
-          <li>Download the installer, then run the line for it in PowerShell to see its SHA-256:
+          <li>Download the file, then run the line for it in PowerShell to see its SHA-256:
             <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Ram-Ming-Setup.exe"</pre>
-            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre></li>
-          <li>Compare it with the SHA-256 on the release page of <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest"><span class="nb">Ram-Ming</span></a> or <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.2.0"><span class="nb">Sys-Torming</span></a>. If the two differ, delete the file.</li>
-          <li>If they match and you trust the source, open the file and choose Install. You find the app in the Start menu.</li>
+            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre>
+            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Rec-Koning.exe"</pre></li>
+          <li>Compare it with the SHA-256 on the release page of <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest"><span class="nb">Ram-Ming</span></a>, <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.2.0"><span class="nb">Sys-Torming</span></a> or <a href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest"><span class="nb">Rec-Koning</span></a>. If the two differ, delete the file.</li>
+          <li>If they match and you trust the source, open the file and choose Install. You find the app in the Start menu. <span class="nb">Rec-Koning</span> has nothing to install: it opens at once.</li>
         </ol>
         <p class="fine">On a PC with Smart App Control switched on, Windows may block them completely. Please leave that protection on.</p>
       </div>
@@ -200,12 +241,14 @@
       <div class="logos">
         <img src="logo-600.jpg" width="200" height="207" loading="lazy" alt="The Ram-Ming logo: a warship rams another ship at sea.">
         <img src="storm.svg" width="200" height="200" loading="lazy" alt="The Sys-Torming logo: a storm cloud with lightning.">
+        <img src="rec.svg" width="200" height="200" loading="lazy" alt="The Rec-Koning logo: a round recorder sign with sound inside it.">
       </div>
       <h2>Free, and the code is open</h2>
       <p class="lede">The apps make no connection to the internet and send nothing to anyone.</p>
       <div class="row">
         <a class="btn chamfer ram" href="https://github.com/ATLAS-XV/Ram-Ming"><span><b class="steel">Ram-Ming on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming"><span><b class="steel">Sys-Torming on GitHub</b><span>MIT licence, C#</span></span></a>
+        <a class="btn chamfer rec" href="https://github.com/ATLAS-XV/Rec-Koning"><span><b class="steel">Rec-Koning on GitHub</b><span>MIT licence, C#</span></span></a>
       </div>
     </div>
   </section>
@@ -229,7 +272,14 @@
       <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/LICENSE">MIT licence</a></li>
       <li><a href="https://github.com/ATLAS-XV/Sys-Torming/blob/main/TRADEMARKS.md">Name and logo</a></li>
     </ul>
-    <p><span class="nb">Ram-Ming</span> and <span class="nb">Sys-Torming</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
+    <ul>
+      <li><span class="nb">Rec-Koning</span></li>
+      <li><a href="https://github.com/ATLAS-XV/Rec-Koning/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Rec-Koning#privacy">Privacy</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Ram-Ming</span>, <span class="nb">Sys-Torming</span> and <span class="nb">Rec-Koning</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
   </div>
 </footer>
 <script src="demo.js"></script>
