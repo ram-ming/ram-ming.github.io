@@ -1,12 +1,15 @@
-# The website of Ram-Ming, Sys-Torming and Rec-Koning
+# The website of Com-Manding, Ram-Ming, Sys-Torming and Rec-Koning
 
 https://ram-ming.github.io/
 
 | File | What it is |
 | --- | --- |
 | `index.html` | The first page, for all apps |
-| `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html` | One page for each app |
-| `site.css` | The look they share. `.ram` is orange, `.sys` is yellow, `.rec` is red |
+| `com-manding/index.html`, `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html` | One page for each app |
+| `site.css` | The look they share. `.com` is blue, `.ram` is orange, `.sys` is yellow, `.rec` is red |
 | `demo.js` | The live demos, with sample apps |
+| `apps.json` | The list of apps that Com-Manding shows. It asks for this file each time it is opened |
 
-**After a new version of Sys-Torming:** its releases are pre-releases, which GitHub leaves out of `releases/latest`. So its links name the version. Replace `v1.5.1` in `index.html` and `sys-torming/index.html`. The links of Ram-Ming and Rec-Koning follow the newest version by themselves.
+**Every download button leads to Com-Manding**, which installs the apps. It finds new versions on GitHub by itself, so nothing here has to change after a release.
+
+**For a new app:** add it to `apps.json`, with a release file of a project of ATLAS-XV on GitHub, and give it a page of its own. `src/Core.cs` of Com-Manding says what each line may hold. One that breaks a rule is left out without a word, so open Com-Manding afterwards and look.

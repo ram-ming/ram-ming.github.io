@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "apps": [
+    {
+      "id": "ram-ming",
+      "name": "Ram-Ming",
+      "repo": "ATLAS-XV/Ram-Ming",
+      "kind": "setup",
+      "file": "Ram-Ming-Setup.exe",
+      "page": "https://ram-ming.github.io/ram-ming/",
+      "line": "Idle apps hog your RAM. Ram them.|Οι αδρανείς εφαρμογές τρώνε τη RAM σου. Εμβόλισέ τες.",
+      "about": "Compresses apps you are not using when RAM gets tight. They stay open.|Συμπιέζει όσες εφαρμογές δεν χρησιμοποιείς όταν στενεύει η RAM. Μένουν ανοιχτές.",
+      "color": "#FF5A26",
+      "ink": "#160A05",
+      "turn": -45,
+      "sign": "M28 92l12-12h176l12 12v54h-14v30h-14v-30h-7v30h-14v-30h-7v30h-14v-30h-28v30h-14v-30h-7v30h-14v-30h-7v30h-14v-30h-7v30h-14v-30h-7v30h-14v-30h-4zM51 96h40v32h-40zM108 96h40v32h-40zM165 96h40v32h-40z"
+    },
+    {
+      "id": "sys-torming",
+      "name": "Sys-Torming",
+      "repo": "ATLAS-XV/Sys-Torming",
+      "kind": "setup",
+      "file": "Sys-Torming-Setup.exe",
+      "page": "https://ram-ming.github.io/sys-torming/",
+      "line": "See every watt. Rule every app.|Δες κάθε watt. Κάνε κουμάντο σε κάθε εφαρμογή.",
+      "about": "Shows watts and temperatures, holds apps to your limits, and deletes them completely.|Δείχνει watt και θερμοκρασίες, κρατάει τις εφαρμογές στα όριά σου και τις διαγράφει τελείως.",
+      "color": "#FFC400",
+      "ink": "#161000",
+      "sign": "M40 102V78l22-20h30l18-22h42l20 20 28 8 16 18v20zM126 114l-44 58h36l-16 60 76-78h-40l24-40z"
+    },
+    {
+      "id": "rec-koning",
+      "name": "Rec-Koning",
+      "repo": "ATLAS-XV/Rec-Koning",
+      "kind": "program",
+      "file": "Rec-Koning.exe",
+      "page": "https://ram-ming.github.io/rec-koning/",
+      "line": "Pick an app. Record only that.|Διάλεξε μια εφαρμογή. Γράψε μόνο αυτήν.",
+      "about": "Saves the sound of the apps you choose as MP3, and nothing else.|Γράφει σε MP3 τον ήχο των εφαρμογών που διαλέγεις, και τίποτα άλλο.",
+      "color": "#FF4053",
+      "ink": "#1C0307",
+      "sign": "M46 128A82 82 0 1 1 210 128A82 82 0 1 1 46 128ZM74 111h14v34h-14zM97 92h14v72h-14zM120 72h16v112h-16zM145 92h14v72h-14zM168 111h14v34h-14z"
+    }
+  ]
+}

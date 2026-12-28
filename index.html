@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ram-Ming, Sys-Torming and Rec-Koning: free apps for Windows 10 and 11</title>
-<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Rec-Koning records the sound of the apps you choose, and nothing else. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
+<title>Ram-Ming, Sys-Torming, Rec-Koning and Com-Manding: free apps for Windows 10 and 11</title>
+<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Rec-Koning records the sound of the apps you choose, and nothing else. Com-Manding gets you all of them. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
 <meta name="theme-color" content="#0D1115">
 <link rel="canonical" href="https://ram-ming.github.io/">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
@@ -13,7 +13,7 @@
 <meta property="og:description" content="Your PC, under control. Three free, open source apps for Windows 10 and 11.">
 <meta property="og:url" content="https://ram-ming.github.io/">
 <meta property="og:image" content="https://ram-ming.github.io/social-all.png">
-<meta property="og:image:alt" content="The words: Your PC, under control. Below them the logos of Ram-Ming, two warships colliding, Sys-Torming, a storm cloud with lightning, and Rec-Koning, a round recorder sign with sound inside it.">
+<meta property="og:image:alt" content="The words: Your PC, under control. Below them the logos of Ram-Ming, a RAM stick, Sys-Torming, a storm cloud with lightning, and Rec-Koning, a round recorder sign with sound inside it.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -25,6 +25,7 @@
       <span><b class="steel">ATLAS-XV</b><small>Free apps for Windows, beta</small></span>
     </a>
     <nav class="apps steel" aria-label="Apps">
+      <a class="com chamfer" href="com-manding/"><img src="com.svg" width="34" height="34" alt="">Com-Manding</a>
       <a class="ram chamfer" href="ram-ming/"><img src="ram.svg" width="34" height="34" alt="">Ram-Ming</a>
       <a class="sys chamfer" href="sys-torming/"><img src="storm.svg" width="34" height="34" alt="">Sys-Torming</a>
       <a class="rec chamfer" href="rec-koning/"><img src="rec.svg" width="34" height="34" alt="">Rec-Koning</a>
@@ -38,22 +39,17 @@
     <div class="wrap">
       <div>
         <h1>Your PC, under control.</h1>
-        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. <span class="nb">Rec-Koning</span> records the sound of the apps you choose, and nothing else. Use one of them, or all together.</p>
-        <div class="pair">
-          <a class="btn chamfer ram" href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest/download/Ram-Ming-Setup.exe">
-            <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
-            <span><b class="steel">Download Ram-Ming</b><span>Installer, free beta</span></span>
-          </a>
-          <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming/releases/download/v1.5.1/Sys-Torming-Setup.exe">
-            <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
-            <span><b class="steel">Download Sys-Torming</b><span>Installer, free beta</span></span>
-          </a>
-          <a class="btn chamfer rec" href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest/download/Rec-Koning.exe">
-            <svg width="34" height="42" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
-            <span><b class="steel">Download Rec-Koning</b><span>One file, free beta</span></span>
-          </a>
-        </div>
-        <p class="fine">For Windows 10 and 11 on a 64-bit PC. None of them needs an administrator to install. <a href="#install">Read this before you install</a>.</p>
+        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. <span class="nb">Rec-Koning</span> records the sound of the apps you choose, and nothing else. Take one of them, or all.</p>
+        <ul class="all" aria-label="The apps">
+          <li><a href="ram-ming/"><img src="ram.svg" width="52" height="52" alt="Ram-Ming"></a></li>
+          <li><a href="sys-torming/"><img src="storm.svg" width="52" height="52" alt="Sys-Torming"></a></li>
+          <li><a href="rec-koning/"><img src="rec.svg" width="52" height="52" alt="Rec-Koning"></a></li>
+        </ul>
+        <a class="btn chamfer com" href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">
+          <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+          <span><b class="steel">Get the apps</b><span>Downloads Com-Manding, free beta</span></span>
+        </a>
+        <p class="fine">For Windows 10 and 11 on a 64-bit PC. Nothing needs an administrator to install. <a href="#install">Read this before you install</a>.</p>
       </div>
 
       <div>
@@ -118,6 +114,19 @@
       </div>
     </div>
   </div>
+
+  <section class="com" id="com-manding">
+    <div class="wrap split wide">
+      <div>
+        <h2>One download, every app</h2>
+        <p class="lede">With <span class="nb">Com-Manding</span> you install the apps you want, keep them up to date and open them, all from one window. New apps show up there by themselves.</p>
+        <a class="more chamfer" href="com-manding/">More about Com-Manding</a>
+      </div>
+      <figure>
+        <img src="com-manding/main.png" width="1080" height="720" loading="lazy" alt="The Com-Manding window: a card for each app with its version and a button, and a large button that updates all of them.">
+      </figure>
+    </div>
+  </section>
 
   <section class="band" id="apps">
     <div class="wrap duo">
@@ -225,12 +234,10 @@
         <h2>Windows may warn you</h2>
         <p class="lede">The apps have no paid signature, so Windows may say that it does not know them. Do not just click the warning away. Check the file first.</p>
         <ol class="steps">
-          <li>Download the file, then run the line for it in PowerShell to see its SHA-256:
-            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Ram-Ming-Setup.exe"</pre>
-            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Sys-Torming-Setup.exe"</pre>
-            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Rec-Koning.exe"</pre></li>
-          <li>Compare it with the SHA-256 on the release page of <a href="https://github.com/ATLAS-XV/Ram-Ming/releases/latest"><span class="nb">Ram-Ming</span></a>, <a href="https://github.com/ATLAS-XV/Sys-Torming/releases/tag/v1.5.1"><span class="nb">Sys-Torming</span></a> or <a href="https://github.com/ATLAS-XV/Rec-Koning/releases/latest"><span class="nb">Rec-Koning</span></a>. If the two differ, delete the file.</li>
-          <li>If they match and you trust the source, open the file and choose Install. You find the app in the Start menu. <span class="nb">Rec-Koning</span> has nothing to install: it opens at once.</li>
+          <li>Download <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">Com-Manding-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+            <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Com-Manding-Setup.exe"</pre></li>
+          <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest">the release page</a>. If the two differ, delete the file.</li>
+          <li>If they match and you trust the source, open it and choose Install. The apps that you get with it are checked in the same way, by <span class="nb">Com-Manding</span> itself.</li>
         </ol>
         <p class="fine">On a PC with Smart App Control switched on, Windows may block them completely. Please leave that protection on.</p>
       </div>
@@ -240,13 +247,15 @@
   <section class="end band">
     <div class="wrap">
       <div class="logos">
+        <img src="com.svg" width="200" height="200" loading="lazy" alt="The Com-Manding logo: three chevrons.">
         <img src="ram.svg" width="200" height="200" loading="lazy" alt="The Ram-Ming icon: a RAM stick.">
         <img src="storm.svg" width="200" height="200" loading="lazy" alt="The Sys-Torming logo: a storm cloud with lightning.">
         <img src="rec.svg" width="200" height="200" loading="lazy" alt="The Rec-Koning logo: a round recorder sign with sound inside it.">
       </div>
       <h2>Free, and the code is open</h2>
-      <p class="lede">The apps make no connection to the internet and send nothing to anyone.</p>
+      <p class="lede">The apps send nothing about you to anyone. Only <span class="nb">Com-Manding</span> goes online, to ask GitHub what is new.</p>
       <div class="row">
+        <a class="btn chamfer com" href="https://github.com/ATLAS-XV/Com-Manding"><span><b class="steel">Com-Manding on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer ram" href="https://github.com/ATLAS-XV/Ram-Ming"><span><b class="steel">Ram-Ming on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming"><span><b class="steel">Sys-Torming on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer rec" href="https://github.com/ATLAS-XV/Rec-Koning"><span><b class="steel">Rec-Koning on GitHub</b><span>MIT licence, C#</span></span></a>
@@ -257,6 +266,13 @@
 
 <footer>
   <div class="wrap">
+    <ul>
+      <li><span class="nb">Com-Manding</span></li>
+      <li><a href="https://github.com/ATLAS-XV/Com-Manding/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Com-Manding#privacy">Privacy</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Com-Manding/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Com-Manding/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
     <ul>
       <li><span class="nb">Ram-Ming</span></li>
       <li><a href="https://github.com/ATLAS-XV/Ram-Ming/issues">Report a mistake</a></li>
@@ -280,7 +296,7 @@
       <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/LICENSE">MIT licence</a></li>
       <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/TRADEMARKS.md">Name and logo</a></li>
     </ul>
-    <p><span class="nb">Ram-Ming</span>, <span class="nb">Sys-Torming</span> and <span class="nb">Rec-Koning</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
+    <p><span class="nb">Com-Manding</span>, <span class="nb">Ram-Ming</span>, <span class="nb">Sys-Torming</span> and <span class="nb">Rec-Koning</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
   </div>
 </footer>
 <script src="demo.js"></script>

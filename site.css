@@ -1,14 +1,15 @@
-/* One look for all apps. .ram, .sys and .rec choose the colour, everything else is shared. */
+/* One look for all apps. .com, .ram, .sys and .rec choose the colour, everything else is shared. */
 :root{
   color-scheme:dark;
   --sea:#0D1115; --deep-sea:#0B0F13; --hull:#151B21; --deck:#1C242C; --plate:#222B34; --packed:#2C3742; --line:#33404C;
   --free:#11202B; --cooling:#5A6875; --foam:#F2F5F7; --soft:#C9D2DA; --mist:#9AA8B5;
-  --fire:#FF5A26; --volt:#FFC400; --siren:#FF4053; --idle:#4FA3DA; --soot:#160A05;
+  --fire:#FF5A26; --volt:#FFC400; --siren:#FF4053; --signal:#38A8FF; --idle:#4FA3DA; --soot:#160A05;
   --steel:Bahnschrift,"DIN Condensed","Roboto Condensed","Arial Narrow",sans-serif;
   --text:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
   --cut:16px;
   --main:var(--foam); --hot:#FFFFFF; --deep:#D5DCE2; --on:#0B0F13;
 }
+.com{--main:var(--signal);--hot:#6BC0FF;--deep:#1E8CE0;--on:#02101C}
 .ram{--main:var(--fire);--hot:#FF7A4D;--deep:#E8420F;--on:#160A05}
 .sys{--main:var(--volt);--hot:#FFD84D;--deep:#E0AC00;--on:#161000}
 .rec{--main:var(--siren);--hot:#FF6B7A;--deep:#DB2A3D;--on:#1C0307}
@@ -56,6 +57,8 @@ h1 span{color:var(--main);display:block}
 .btn span span{display:block;font-size:15px;font-weight:600;line-height:1.35}
 .btn svg{flex:none}
 .pair{display:grid;gap:10px;max-width:440px}
+.all{display:flex;gap:10px;margin:0 0 26px;padding:0;list-style:none}
+.all img{width:52px;height:52px}
 .fine{color:var(--mist);font-size:15px;margin:16px 0 0}
 
 /* The live demos */
@@ -214,7 +217,7 @@ footer p{margin:0;max-width:62em}
 @media (max-width:1240px){
   .pair .btn{padding-right:16px;gap:12px}.pair .btn b{font-size:21px}
 }
-@media (max-width:1100px){
+@media (max-width:1280px){
   .apps a{padding-right:12px;font-size:19px}
 }
 @media (max-width:960px){
@@ -228,8 +231,8 @@ footer p{margin:0;max-width:62em}
 @media (max-width:620px){
   .top{padding-block:16px 10px}
   .brand img{width:46px;height:46px}.brand b{font-size:27px}
-  .apps{flex-basis:100%}
-  .apps a{flex:1;justify-content:center;padding-inline:6px;background:var(--hull);font-size:min(18px,4.7vw)}
+  .apps{flex-basis:100%;display:grid;grid-template-columns:1fr 1fr}
+  .apps a{flex:1;justify-content:center;padding-inline:6px;background:var(--hull);font-size:min(20px,5.4vw)}
   .apps img{display:none}
   .map{height:520px}
   .sys .map{height:430px}
