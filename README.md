@@ -1,12 +1,12 @@
-# The website of Com-Manding, Ram-Ming, Sys-Torming, Rec-Koning and Cap-Turing
+# The website of Com-Manding, Ram-Ming, Sys-Torming, Rec-Koning, Cap-Turing and Missile-Ing
 
 https://ram-ming.github.io/
 
 | File | What it is |
 | --- | --- |
 | `index.html` | The first page, for all apps |
-| `com-manding/index.html`, `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html`, `cap-turing/index.html` | One page for each app |
-| `site.css` | The look they share. `.com` is blue, `.ram` is orange, `.sys` is yellow, `.rec` is red, `.cap` is purple |
+| `com-manding/index.html`, `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html`, `cap-turing/index.html`, `missile-ing/index.html` | One page for each app |
+| `site.css` | The look they share. `.com` is blue, `.ram` is orange, `.sys` is yellow, `.rec` is red, `.cap` is purple, `.mis` is teal |
 | `demo.js` | The live demos, with sample apps |
 | `apps.json` | The list of apps that Com-Manding shows. It asks for this file each time it is opened |
 

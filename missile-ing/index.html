@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missile-Ing: send a file to the phone on the local network</title>
+<meta name="description" content="Send a file to the phone, or take one from it, by QR, only on the local network. Free and open source, for Windows 10 and 11, by ATLAS-XV. An alpha.">
+<meta name="theme-color" content="#0D1115">
+<link rel="canonical" href="https://ram-ming.github.io/missile-ing/">
+<link rel="icon" type="image/svg+xml" href="../missile.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Missile-Ing">
+<meta property="og:description" content="Send a file to the phone, or take one from it. Only on the local network. A free, open source app for Windows 10 and 11.">
+<meta property="og:url" content="https://ram-ming.github.io/missile-ing/">
+<meta property="og:image" content="https://ram-ming.github.io/missile-ing/social.png">
+<meta property="og:image:alt" content="The Missile-Ing logo, a missile on a teal badge, next to the words: Send a file to the phone, or take one from it.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="mis">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <img src="../mark.svg" width="52" height="52" alt="">
+      <span><b class="steel">ATLAS-XV</b><small>Free apps for Windows, beta</small></span>
+    </a>
+    <nav class="apps steel" aria-label="Apps">
+      <a class="com chamfer" href="../com-manding/"><img src="../com.svg" width="34" height="34" alt="">Com-Manding</a>
+      <a class="ram chamfer" href="../ram-ming/"><img src="../ram.svg" width="34" height="34" alt="">Ram-Ming</a>
+      <a class="sys chamfer" href="../sys-torming/"><img src="../storm.svg" width="34" height="34" alt="">Sys-Torming</a>
+      <a class="rec chamfer" href="../rec-koning/"><img src="../rec.svg" width="34" height="34" alt="">Rec-Koning</a>
+      <a class="cap chamfer" href="../cap-turing/"><img src="../cap.svg" width="34" height="34" alt="">Cap-Turing</a>
+      <a class="mis chamfer" href="./" aria-current="page"><img src="../missile.svg" width="34" height="34" alt="">Missile-Ing</a>
+    </nav>
+    <a class="source" href="https://github.com/ATLAS-XV/Missile-Ing">Source code</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Send a file to the phone, <span>or take one from it.</span></h1>
+        <p class="lede"><span class="nb">Missile-Ing</span> puts a QR on the PC. Scan it with an iPhone or an Android, and the file moves. The other way works too: the phone sends, the PC receives. Only on the local network.</p>
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">
+          <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+          <span><b class="steel">Get Missile-Ing</b><span>Downloads Com-Manding, which installs it</span></span>
+        </a>
+        <p class="fine">For Windows 10 and 11, on a 64-bit PC. Nothing to install, no administrator. <a href="#before">Read this before you use it</a>.</p>
+      </div>
+      <figure>
+        <img src="main.png" width="1120" height="740" alt="The Missile-Ing window: a QR for two sample files, ready to scan with a phone.">
+        <figcaption>The <span class="nb">Missile-Ing</span> window, shown with sample files. The phone needs no app.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="band" id="choose">
+    <div class="wrap">
+      <h2>The phone and the PC, on the same Wi-Fi</h2>
+      <p class="lede">Choose send or receive, press Start, and scan the QR. The camera opens a page in the browser.</p>
+      <ul class="modes">
+        <li class="chamfer"><h3>Send</h3><p>Choose files, a video, anything. The phone opens a page and downloads them.</p></li>
+        <li class="chamfer"><h3>Receive</h3><p>The phone picks photos, videos or files and sends them to the folder you chose.</p></li>
+        <li class="chamfer"><h3>iPhone and Android</h3><p>No app on the phone. Safari and Chrome open the page.</p></li>
+        <li class="chamfer"><h3>Local network only</h3><p>It listens only on a private address of this PC and on this PC itself. It never opens the router.</p></li>
+        <li class="chamfer"><h3>Stops when you say so</h3><p>It answers only while the window says Sending or Waiting. Stop, or close the window, and the link is gone.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <figure>
+        <img src="main.png" width="1120" height="740" loading="lazy" alt="The Missile-Ing window while it is sending two sample files.">
+        <figcaption>The <span class="nb">Missile-Ing</span> window, shown with sample files.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="shot">
+    <div class="wrap split">
+      <div>
+        <h2>Good to know</h2>
+        <ul class="plain">
+          <li>The phone and the PC must be on the same Wi-Fi, or the phone on the Wi-Fi of this PC</li>
+          <li>If Windows asks about the firewall, allow private networks</li>
+          <li>Anyone on the same network who has the QR can open the page, until you press Stop</li>
+          <li>It makes no connection to the internet. The files stay on the PC and the phone you scanned with</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it cannot do</h2>
+        <ul class="plain">
+          <li>Send a file over the internet, or through the router to another network</li>
+          <li>Work when the phone is on mobile data only</li>
+          <li>Keep the page open after you press Stop or close the window</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="warn" id="before">
+    <div class="wrap split">
+      <div>
+        <h2>Read this before you use it</h2>
+        <p class="lede">This is an alpha and can contain mistakes. It comes without any warranty, and you use it at your own risk.</p>
+        <p>So far it has been tried on one PC, with Windows 10. Try a small file before a large one.</p>
+      </div>
+      <ul class="plain" style="margin-top:0">
+        <li><b>Same network.</b> If the phone cannot open the page, check that both are on the same Wi-Fi and that the firewall allows private networks.</li>
+        <li><b>The QR is the key.</b> Anyone who can see it, on that network, can open the page until you stop.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap split">
+      <div>
+        <h2>Windows may warn you. Check the file first</h2>
+        <p class="lede">Our apps have no paid signature, so Windows may say that it does not know them. Do not just click the warning away.</p>
+        <p class="fine">On a PC with Smart App Control switched on, Windows may block it completely. Please leave that protection on.</p>
+      </div>
+      <ol class="steps">
+        <li>Download <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">Com-Manding-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+          <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Com-Manding-Setup.exe"</pre></li>
+        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest">the release page</a>. If the two differ, delete the file.</li>
+        <li>If they match and you trust the source, open it and choose Install. Then press Install next to <span class="nb">Missile-Ing</span> in <a href="../com-manding/"><span class="nb">Com-Manding</span></a>, which checks that download by itself.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="end band">
+    <div class="wrap">
+      <img class="logo" src="../missile.svg" width="220" height="220" loading="lazy" alt="The Missile-Ing logo: a missile on a teal badge." style="max-width:220px">
+      <h2>Free, and the code is open</h2>
+      <p class="lede">The app makes no connection to the internet and sends nothing to anyone outside your local network.</p>
+      <a class="btn chamfer" href="https://github.com/ATLAS-XV/Missile-Ing"><span><b class="steel">See it on GitHub</b><span>MIT licence, C#</span></span></a>
+    </div>
+  </section>
+
+  <section class="other band">
+    <div class="wrap">
+      <a class="ram chamfer" href="../ram-ming/"><img src="../ram.svg" width="76" height="76" alt=""><span><b class="steel">Short of RAM? See Ram-Ming</b>It compresses the memory of apps you are not using, and they stay open.</span></a>
+      <a class="rec chamfer" href="../rec-koning/"><img src="../rec.svg" width="76" height="76" alt=""><span><b class="steel">Want only the sound? See Rec-Koning</b>It records the apps you choose as MP3, and nothing else.</span></a>
+      <a class="cap chamfer" href="../cap-turing/"><img src="../cap.svg" width="76" height="76" alt=""><span><b class="steel">Want the picture too? See Cap-Turing</b>It records the screens and apps you choose as MP4, with their sound.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://github.com/ATLAS-XV/Missile-Ing/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Missile-Ing#privacy">Privacy of the app</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Missile-Ing/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Missile-Ing/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Missile-Ing</span> is a hobby project by ATLAS-XV and an alpha. It comes as is, without warranty of any kind. It is not from Microsoft or GitHub and not approved by them. Windows is a trademark of Microsoft. iPhone is a trademark of Apple. Android is a trademark of Google. The code was made with the help of AI tools.</p>
+  </div>
+</footer>
+</body>
+</html>

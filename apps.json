@@ -53,6 +53,19 @@
       "color": "#C56BFF",
       "ink": "#14081C",
       "sign": "M54 54h46v16H70v30H54zM156 54h46v46h-16V70h-30zM54 156h16v30h30v16H54zM186 156h16v46h-46v-16h30zM84 92h88v72H84zM112 128a16 16 0 1 0 32 0 16 16 0 1 0-32 0z"
+    },
+    {
+      "id": "missile-ing",
+      "name": "Missile-Ing",
+      "repo": "ATLAS-XV/Missile-Ing",
+      "kind": "program",
+      "file": "Missile-Ing.exe",
+      "page": "https://ram-ming.github.io/missile-ing/",
+      "line": "Send a file to the phone, or take one from it.|Στείλε αρχείο στο κινητό, ή πάρε από αυτό.",
+      "about": "Moves files between this PC and a phone, by QR, only on the local network.|Μεταφέρει αρχεία ανάμεσα σε αυτό το PC και ένα κινητό, με QR, μόνο στο τοπικό δίκτυο.",
+      "color": "#2EE6C8",
+      "ink": "#041614",
+      "sign": "M176 48 L208 80 118 170 86 138 Z M86 138 L118 170 96 204 64 172 Z M78 154 L102 178 70 210 46 186 Z M132 100 L156 124 188 92 164 68 Z M144 96 a12 12 0 1 0 24 0 a12 12 0 1 0 -24 0"
     }
   ]
 }
