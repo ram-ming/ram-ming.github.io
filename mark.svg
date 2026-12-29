@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path fill="#FF5A26" d="M0 4h25l16 28-16 28H11L0 49z"/><path fill="#FFC400" d="M31 4h22l11 11v45H31l16-28z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 240 240">
+  <path fill="#FFC400" d="M8 8h190l50 50v190H58L8 198z"/>
+  <ellipse cx="128" cy="132" rx="98" ry="30" fill="#161000"/>
+  <ellipse cx="128" cy="132" rx="78" ry="16" fill="#FFC400"/>
+  <circle cx="128" cy="120" r="46" fill="#FFF6D0"/>
+  <circle cx="128" cy="120" r="36" fill="#0B0F13"/>
+  <path fill="#FFC400" d="M42 138c14 24 46 38 86 38s72-14 86-38c-16 16-48 26-86 26s-70-10-86-26z"/>
+  <path fill="#161000" d="M58 142c16 16 40 26 70 26s54-10 70-26c-14 12-40 20-70 20s-56-8-70-20z"/>
+</svg>
