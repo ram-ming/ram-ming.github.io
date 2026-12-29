@@ -291,6 +291,74 @@
         draw();
       }, 100);
       tell(); draw();
+    },
+
+    // Cap-Turing: choose screens and apps, press Record, and only those turn purple.
+    cap(root) {
+      const box = root.querySelector('.lanes'), btn = root.querySelector('.go'), num = root.querySelector('.num'), say = teller(root);
+      const BAR = 3, STEP = 5, bump = (t,f,p) => Math.pow(Math.abs(Math.sin(t*f)), p);
+      const apps = [
+        {n:'Screen 1', d:'1920 × 1080', on:true, f:t => .2 + .35*bump(t,1.4,2)},
+        {n:'Screen 2', d:'1280 × 1024', f:t => .15 + .25*bump(t,.7,1)},
+        {n:'Music', d:'Playing', on:true, f:t => .25 + .5*bump(t,2.1,6) + .2*bump(t,5.3,3)},
+        {n:'Racing game', d:'Lap 3 of 5', f:t => .35 + .4*bump(t,.9,1)*bump(t,7,1) + .15*bump(t,.31,2)},
+        {n:'Voice chat', d:'Friends', f:t => Math.sin(t*.8) > -.2 ? .15 + .7*bump(t,5.3,1)*bump(t,1.7,1) : 0}];
+      const colour = getComputedStyle(root).getPropertyValue('--main').trim() || '#C56BFF';
+      let live = false, tick = 0, since = 0, shown = false;
+
+      apps.forEach(a => {
+        const e = a.e = document.createElement('button');
+        e.type = 'button'; e.className = 'lane chamfer';
+        e.innerHTML = '<span><b class="steel"></b><span></span></span><canvas aria-hidden="true"></canvas>';
+        e.querySelector('b').textContent = a.n; e.querySelector('span span').textContent = a.d;
+        a.c = e.querySelector('canvas'); a.past = [];
+        for (let i = 160; i > 0; i--) a.past.push([a.f(50 - i*.1), 0]);
+        e.addEventListener('click', () => { a.on = !a.on; tell(); draw(); });
+        box.append(e);
+      });
+      const chosen = () => apps.filter(a => a.on), names = () => chosen().map(a => a.n).join(', ');
+
+      function draw() {
+        apps.forEach(a => {
+          const c = a.c, k = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight, g = c.getContext('2d');
+          if (!w) return;
+          if (c.width !== Math.round(w*k) || c.height !== Math.round(h*k)) { c.width = Math.round(w*k); c.height = Math.round(h*k); }
+          g.setTransform(k,0,0,k,0,0); g.clearRect(0,0,w,h);
+          for (let i = a.past.length-1, x = w-BAR; i >= 0 && x >= 0; i--, x -= STEP) {
+            const [v, red] = a.past[i], tall = Math.max(2, v*(h-22));
+            g.fillStyle = red ? colour : a.on ? '#9AA8B5' : '#5A6875';
+            g.fillRect(x, (h-tall)/2, BAR, tall);
+          }
+        });
+      }
+
+      function tell(saved) {
+        apps.forEach(a => { a.e.setAttribute('aria-pressed', !!a.on); a.e.disabled = live; });
+        box.classList.toggle('live', live);
+        const n = chosen().length;
+        btn.disabled = !n;
+        if (live) say('Recording', 'Only: ' + names(), 'Stop', 'And save the film', 'go');
+        else if (saved) say('Saved', names() + ': one film, the rest stayed out', 'Record', n ? n + ' chosen, one film' : 'Nothing chosen', 'go');
+        else say('Ready', n ? 'Will record only: ' + names() : 'Choose a screen or an app first', 'Record', n ? n + ' chosen, one film' : 'Nothing chosen', 'go');
+      }
+
+      btn.addEventListener('click', () => {
+        live = !live; since = tick;
+        if (live) num.textContent = '00:00';
+        if (calm.matches) { apps.forEach(a => a.past.forEach(p => p[1] = live && a.on ? 1 : 0)); draw(); }
+        tell(!live);
+      });
+
+      new IntersectionObserver(l => { shown = l[l.length-1].isIntersecting; if (shown) draw(); }).observe(box);
+      new ResizeObserver(draw).observe(box);
+      setInterval(() => {
+        if (calm.matches || document.hidden || !shown) return;
+        const t = 50 + ++tick*.1;
+        apps.forEach(a => { a.past.push([a.f(t), live && a.on ? 1 : 0]); if (a.past.length > 400) a.past.shift(); });
+        if (live) { const s = Math.floor((tick-since)/10); num.textContent = String(Math.floor(s/60)).padStart(2,'0') + ':' + String(s%60).padStart(2,'0'); }
+        draw();
+      }, 100);
+      tell(); draw();
     }
   };
 

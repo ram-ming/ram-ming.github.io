@@ -40,6 +40,19 @@
       "color": "#FF4053",
       "ink": "#1C0307",
       "sign": "M46 128A82 82 0 1 1 210 128A82 82 0 1 1 46 128ZM74 111h14v34h-14zM97 92h14v72h-14zM120 72h16v112h-16zM145 92h14v72h-14zM168 111h14v34h-14z"
+    },
+    {
+      "id": "cap-turing",
+      "name": "Cap-Turing",
+      "repo": "ATLAS-XV/Cap-Turing",
+      "kind": "program",
+      "file": "Cap-Turing.exe",
+      "page": "https://ram-ming.github.io/cap-turing/",
+      "line": "Pick a screen, or an app. Record only that.|Διάλεξε οθόνη, ή εφαρμογή. Γράψε μόνο αυτό.",
+      "about": "Saves the picture of the screens and apps you choose as MP4, with their sound.|Γράφει σε MP4 την εικόνα από τις οθόνες και τις εφαρμογές που διαλέγεις, μαζί με τον ήχο τους.",
+      "color": "#C56BFF",
+      "ink": "#14081C",
+      "sign": "M54 54h46v16H70v30H54zM156 54h46v46h-16V70h-30zM54 156h16v30h30v16H54zM186 156h16v46h-46v-16h30zM84 92h88v72H84zM112 128a16 16 0 1 0 32 0 16 16 0 1 0-32 0z"
     }
   ]
 }

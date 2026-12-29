@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cap-Turing: record one screen or one app on Windows 10 and 11</title>
+<meta name="description" content="Pick a screen, or an app, and record only that, several at once, or the whole PC, to MP4. Free and open source, for Windows 10 and 11, by ATLAS-XV. A beta.">
+<meta name="theme-color" content="#0D1115">
+<link rel="canonical" href="https://ram-ming.github.io/cap-turing/">
+<link rel="icon" type="image/svg+xml" href="../cap.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cap-Turing">
+<meta property="og:description" content="Pick a screen, or an app. Record only that. A free, open source app for Windows 10 and 11.">
+<meta property="og:url" content="https://ram-ming.github.io/cap-turing/">
+<meta property="og:image" content="https://ram-ming.github.io/cap-turing/social.png">
+<meta property="og:image:alt" content="The Cap-Turing logo, a viewfinder on a purple badge, next to the words: Pick a screen, or an app. Record only that.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body class="cap">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <img src="../mark.svg" width="52" height="52" alt="">
+      <span><b class="steel">ATLAS-XV</b><small>Free apps for Windows, beta</small></span>
+    </a>
+    <nav class="apps steel" aria-label="Apps">
+      <a class="com chamfer" href="../com-manding/"><img src="../com.svg" width="34" height="34" alt="">Com-Manding</a>
+      <a class="ram chamfer" href="../ram-ming/"><img src="../ram.svg" width="34" height="34" alt="">Ram-Ming</a>
+      <a class="sys chamfer" href="../sys-torming/"><img src="../storm.svg" width="34" height="34" alt="">Sys-Torming</a>
+      <a class="rec chamfer" href="../rec-koning/"><img src="../rec.svg" width="34" height="34" alt="">Rec-Koning</a>
+      <a class="cap chamfer" href="./" aria-current="page"><img src="../cap.svg" width="34" height="34" alt="">Cap-Turing</a>
+    </nav>
+    <a class="source" href="https://github.com/ATLAS-XV/Cap-Turing">Source code</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Pick a screen, or an app. <span>Record only that.</span></h1>
+        <p class="lede"><span class="nb">Cap-Turing</span> records the picture of one screen, or of one app, and saves it as MP4 with the sound that belongs to it. Whatever else happens on the PC stays out. Or it records several screens, several apps, or the whole PC.</p>
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">
+          <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
+          <span><b class="steel">Get Cap-Turing</b><span>Downloads Com-Manding, which installs it</span></span>
+        </a>
+        <p class="fine">For Windows 11, or Windows 10 version 2004 or later, on a 64-bit PC. Nothing to install, no administrator. <a href="#before">Read this before you use it</a>.</p>
+      </div>
+
+        <div class="demo" data-demo="cap">
+          <div class="gauge">
+            <span class="num steel">00:00</span>
+            <p class="state" role="status"><b class="st">Ready</b><span class="sub">Will record only: Screen 1, Music</span></p>
+          </div>
+          <div class="lanes" role="group" aria-label="Sample screens and apps. Choose the ones to record."></div>
+          <div class="under">
+            <button class="btn chamfer go" type="button" data-mode="go"><span><b class="steel bt">Record</b><span class="bs">2 chosen, one film</span></span></button>
+            <ul class="key">
+              <li style="--c:var(--main)">Recorded</li>
+              <li style="--c:var(--mist)">Chosen</li>
+              <li style="--c:var(--cooling)">Stays out</li>
+              <li class="note">A demo with sample screens and apps. It does not look at your PC.</li>
+            </ul>
+          </div>
+        </div>
+    </div>
+  </div>
+
+  <section class="band" id="choose">
+    <div class="wrap">
+      <h2>You choose what gets in</h2>
+      <p class="lede">The list shows the screens and the apps that are open. Switch on what you want and press Record.</p>
+      <ul class="modes">
+        <li class="chamfer"><h3>One screen</h3><p>Its picture, and the sound of the whole PC, unless you also choose apps. Other screens stay out.</p></li>
+        <li class="chamfer"><h3>One app</h3><p>Its window, even when others cover it, and only the sound of that app.</p></li>
+        <li class="chamfer"><h3>Several at once</h3><p>Several screens, several apps, or both, all in one film.</p></li>
+        <li class="chamfer"><h3>The whole PC</h3><p>Every screen, and everything you hear.</p></li>
+        <li class="chamfer"><h3>Finished files</h3><p>When the app closes, or you close <span class="nb">Cap-Turing</span>, the file is completed first. MP4 with H.264 and AAC, in a folder you choose.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <figure>
+        <img src="main.png" width="1180" height="760" loading="lazy" alt="The Cap-Turing window: Screen 1 and Music are being recorded, while Screen 2 and other apps stay out.">
+        <figcaption>The <span class="nb">Cap-Turing</span> window, shown with sample screens and apps. The racing game is playing too, but it stays out.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="shot">
+    <div class="wrap split">
+      <div>
+        <h2>Good to know</h2>
+        <ul class="plain">
+          <li>Your microphone is not in it. From a voice chat you get the others, not yourself</li>
+          <li>A browser counts as one app: all its tabs belong together</li>
+          <li>The sound is taken the same way as in Rec-Koning: one app, several, or the whole PC</li>
+          <li>It makes no connection to the internet. Your recordings are ordinary files in your folder</li>
+        </ul>
+      </div>
+      <div>
+        <h2>What it cannot do</h2>
+        <ul class="plain">
+          <li>Record protected picture or sound, as some streaming services use. It can turn out black or silent</li>
+          <li>Hear an app that you muted in the volume mixer of Windows</li>
+          <li>Put your own voice in: the microphone stays out</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="warn" id="before">
+    <div class="wrap split">
+      <div>
+        <h2>Read this before you use it</h2>
+        <p class="lede">This is a beta and can contain mistakes. It comes without any warranty, and you use it at your own risk.</p>
+        <p>So far it has been tried on one PC, with Windows 10. Try a short recording before one that matters.</p>
+      </div>
+      <ul class="plain" style="margin-top:0">
+        <li><b>Ask before you record people.</b> In many countries the law wants their consent.</li>
+        <li><b>Music, films and streams</b> can be protected by copyright. Check what you may do with a recording.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap split">
+      <div>
+        <h2>Windows may warn you. Check the file first</h2>
+        <p class="lede">Our apps have no paid signature, so Windows may say that it does not know them. Do not just click the warning away.</p>
+        <p>Rather without <span class="nb">Com-Manding</span>? It is a single file, on <a href="https://github.com/ATLAS-XV/Cap-Turing/releases">the release page of <span class="nb">Cap-Turing</span></a>.</p>
+        <p class="fine">On a PC with Smart App Control switched on, Windows may block it completely. Please leave that protection on.</p>
+      </div>
+      <ol class="steps">
+        <li>Download <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">Com-Manding-Setup.exe</a>, then run this in PowerShell to see its SHA-256:
+          <pre class="chamfer" tabindex="0">Get-FileHash "$HOME\Downloads\Com-Manding-Setup.exe"</pre></li>
+        <li>Compare it with the SHA-256 on <a href="https://github.com/ATLAS-XV/Com-Manding/releases/latest">the release page</a>. If the two differ, delete the file.</li>
+        <li>If they match and you trust the source, open it and choose Install. Then press Install next to <span class="nb">Cap-Turing</span> in <a href="../com-manding/"><span class="nb">Com-Manding</span></a>, which checks that download by itself.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="end band">
+    <div class="wrap">
+      <img class="logo" src="../cap.svg" width="220" height="220" loading="lazy" alt="The Cap-Turing logo: a viewfinder on a purple badge." style="max-width:220px">
+      <h2>Free, and the code is open</h2>
+      <p class="lede">The app makes no connection to the internet and sends nothing to anyone.</p>
+      <a class="btn chamfer" href="https://github.com/ATLAS-XV/Cap-Turing"><span><b class="steel">See it on GitHub</b><span>MIT licence, C#</span></span></a>
+    </div>
+  </section>
+
+  <section class="other band">
+    <div class="wrap">
+      <a class="rec chamfer" href="../rec-koning/"><img src="../rec.svg" width="76" height="76" alt=""><span><b class="steel">Want only the sound? See Rec-Koning</b>It records the apps you choose as MP3, and nothing else.</span></a>
+      <a class="ram chamfer" href="../ram-ming/"><img src="../ram.svg" width="76" height="76" alt=""><span><b class="steel">Short of RAM? See Ram-Ming</b>It compresses the memory of apps you are not using, and they stay open.</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing#privacy">Privacy of the app</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Cap-Turing</span> is a hobby project by ATLAS-XV and a beta. It comes as is, without warranty of any kind. It is not from Microsoft or GitHub and not approved by them. Windows is a trademark of Microsoft. The code was made with the help of AI tools.</p>
+  </div>
+</footer>
+<script src="../demo.js"></script>
+</body>
+</html>

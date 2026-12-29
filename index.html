@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ram-Ming, Sys-Torming, Rec-Koning and Com-Manding: free apps for Windows 10 and 11</title>
-<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Rec-Koning records the sound of the apps you choose, and nothing else. Com-Manding gets you all of them. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
+<title>Ram-Ming, Sys-Torming, Rec-Koning, Cap-Turing and Com-Manding: free apps for Windows 10 and 11</title>
+<meta name="description" content="Ram-Ming frees RAM from apps you left open. Sys-Torming shows your watts, sets limits and puts your game first. Rec-Koning records the sound of the apps you choose. Cap-Turing records the screens and apps you choose. Com-Manding gets you all of them. Free and open source, for Windows 10 and 11, by ATLAS-XV.">
 <meta name="theme-color" content="#0D1115">
 <link rel="canonical" href="https://ram-ming.github.io/">
 <link rel="icon" type="image/svg+xml" href="mark.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ram-Ming, Sys-Torming and Rec-Koning">
-<meta property="og:description" content="Your PC, under control. Three free, open source apps for Windows 10 and 11.">
+<meta property="og:title" content="Ram-Ming, Sys-Torming, Rec-Koning and Cap-Turing">
+<meta property="og:description" content="Your PC, under control. Four free, open source apps for Windows 10 and 11.">
 <meta property="og:url" content="https://ram-ming.github.io/">
 <meta property="og:image" content="https://ram-ming.github.io/social-all.png">
-<meta property="og:image:alt" content="The words: Your PC, under control. Below them the logos of Ram-Ming, a RAM stick, Sys-Torming, a storm cloud with lightning, and Rec-Koning, a round recorder sign with sound inside it.">
+<meta property="og:image:alt" content="The words: Your PC, under control. Below them Ram-Ming, Sys-Torming, Rec-Koning and Cap-Turing.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -29,6 +29,7 @@
       <a class="ram chamfer" href="ram-ming/"><img src="ram.svg" width="34" height="34" alt="">Ram-Ming</a>
       <a class="sys chamfer" href="sys-torming/"><img src="storm.svg" width="34" height="34" alt="">Sys-Torming</a>
       <a class="rec chamfer" href="rec-koning/"><img src="rec.svg" width="34" height="34" alt="">Rec-Koning</a>
+      <a class="cap chamfer" href="cap-turing/"><img src="cap.svg" width="34" height="34" alt="">Cap-Turing</a>
     </nav>
     <a class="source" href="https://github.com/ATLAS-XV">Source code</a>
   </div>
@@ -39,11 +40,12 @@
     <div class="wrap">
       <div>
         <h1>Your PC, under control.</h1>
-        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. <span class="nb">Rec-Koning</span> records the sound of the apps you choose, and nothing else. Take one of them, or all.</p>
+        <p class="lede"><span class="nb">Ram-Ming</span> frees RAM from apps you left open. <span class="nb">Sys-Torming</span> shows your watts, sets limits and puts your game first. <span class="nb">Rec-Koning</span> records the sound of the apps you choose, and nothing else. <span class="nb">Cap-Turing</span> records the screens and apps you choose, with their sound. Take one of them, or all.</p>
         <ul class="all" aria-label="The apps">
           <li><a href="ram-ming/"><img src="ram.svg" width="52" height="52" alt="Ram-Ming"></a></li>
           <li><a href="sys-torming/"><img src="storm.svg" width="52" height="52" alt="Sys-Torming"></a></li>
           <li><a href="rec-koning/"><img src="rec.svg" width="52" height="52" alt="Rec-Koning"></a></li>
+          <li><a href="cap-turing/"><img src="cap.svg" width="52" height="52" alt="Cap-Turing"></a></li>
         </ul>
         <a class="btn chamfer com" href="https://github.com/ATLAS-XV/Com-Manding/releases/latest/download/Com-Manding-Setup.exe">
           <svg width="38" height="46" viewBox="0 0 38 46" aria-hidden="true"><path fill="currentColor" d="M12 0h14v18h12L19 36 0 18h12zM0 40h38v6H0z"/></svg>
@@ -57,6 +59,7 @@
           <button class="ram chamfer" type="button" role="tab" id="t-ram" aria-controls="d-ram" aria-selected="true"><img src="ram.svg" width="40" height="40" alt=""><span><b class="steel">Ram-Ming</b>Your RAM</span></button>
           <button class="sys chamfer" type="button" role="tab" id="t-sys" aria-controls="d-sys" aria-selected="false" tabindex="-1"><img src="storm.svg" width="40" height="40" alt=""><span><b class="steel">Sys-Torming</b>Your watts</span></button>
           <button class="rec chamfer" type="button" role="tab" id="t-rec" aria-controls="d-rec" aria-selected="false" tabindex="-1"><img src="rec.svg" width="40" height="40" alt=""><span><b class="steel">Rec-Koning</b>Your sound</span></button>
+          <button class="cap chamfer" type="button" role="tab" id="t-cap" aria-controls="d-cap" aria-selected="false" tabindex="-1"><img src="cap.svg" width="40" height="40" alt=""><span><b class="steel">Cap-Turing</b>Your picture</span></button>
         </div>
 
         <div class="demo ram" data-demo="ram" id="d-ram" role="tabpanel" aria-labelledby="t-ram">
@@ -108,6 +111,23 @@
               <li style="--c:var(--mist)">Chosen</li>
               <li style="--c:var(--cooling)">Stays out</li>
               <li class="note">A demo with sample apps. It does not listen to your PC.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="demo cap" id="d-cap" role="tabpanel" aria-labelledby="t-cap" data-demo="cap" hidden>
+          <div class="gauge">
+            <span class="num steel">00:00</span>
+            <p class="state" role="status"><b class="st">Ready</b><span class="sub">Will record only: Screen 1, Music</span></p>
+          </div>
+          <div class="lanes" role="group" aria-label="Sample screens and apps. Choose the ones to record."></div>
+          <div class="under">
+            <button class="btn chamfer go" type="button" data-mode="go"><span><b class="steel bt">Record</b><span class="bs">2 chosen, one film</span></span></button>
+            <ul class="key">
+              <li style="--c:var(--lens)">Recorded</li>
+              <li style="--c:var(--mist)">Chosen</li>
+              <li style="--c:var(--cooling)">Stays out</li>
+              <li class="note">A demo with sample screens and apps. It does not look at your PC.</li>
             </ul>
           </div>
         </div>
@@ -178,6 +198,22 @@
           <a class="more chamfer" href="rec-koning/">More about Rec-Koning</a>
         </div>
       </article>
+      <article class="card cap chamfer">
+        <div class="field">
+          <svg width="300" height="250" viewBox="0 0 300 250" aria-hidden="true"><path fill="#14081C" d="M118 48h46v16h-30v30h-16zM220 48h46v46h-16V64h-30zM118 150h16v30h30v16h-46zM250 150h16v46h-46v-16h30z"/><path fill="#14081C" d="M148 86h88v72h-88z"/><circle cx="192" cy="122" r="16" fill="#C56BFF"/></svg>
+          <h2>Cap-Turing</h2>
+          <p>Pick a screen, or an app. Record only that.</p>
+        </div>
+        <div class="body">
+          <ul class="plain">
+            <li>Records one screen. Other screens stay out</li>
+            <li>One app, even when other windows cover it</li>
+            <li>Several screens or apps at once, in one MP4</li>
+            <li>Or the whole PC: every screen, and everything you hear</li>
+          </ul>
+          <a class="more chamfer" href="cap-turing/">More about Cap-Turing</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -197,7 +233,7 @@
   <section class="band" id="which">
     <div class="wrap">
       <h2>Ram-Ming or Sys-Torming?</h2>
-      <p class="lede">Only short of RAM? Take <span class="nb">Ram-Ming</span>. Want a say in what every app may use? Take <span class="nb">Sys-Torming</span>. <span class="nb">Rec-Koning</span> does something else, and gets along with both: it records sound.</p>
+      <p class="lede">Only short of RAM? Take <span class="nb">Ram-Ming</span>. Want a say in what every app may use? Take <span class="nb">Sys-Torming</span>. <span class="nb">Rec-Koning</span> does something else, and gets along with both: it records sound. <span class="nb">Cap-Turing</span> records the picture as well.</p>
       <table class="versus">
         <colgroup><col><col><col></colgroup>
         <thead><tr><td style="border:0"></td><th scope="col" class="ram steel">Ram-Ming</th><th scope="col" class="sys steel">Sys-Torming</th></tr></thead>
@@ -227,7 +263,7 @@
           <li>What <span class="nb">Sys-Torming</span> deletes cannot be brought back, and files that you keep in the folders of that app go too. Read the whole list first.</li>
           <li>The crash protection of <span class="nb">Sys-Torming</span> can close an app without asking. What you did not save in it is lost. You can switch it off in Settings.</li>
           <li>Other apps and games can have their own rules about programs that act on them. Check those rules.</li>
-          <li>With <span class="nb">Rec-Koning</span>, ask people before you record them. In many countries the law wants their consent.</li>
+          <li>With <span class="nb">Rec-Koning</span> and <span class="nb">Cap-Turing</span>, ask people before you record them. In many countries the law wants their consent.</li>
         </ul>
       </div>
       <div>
@@ -251,6 +287,7 @@
         <img src="ram.svg" width="200" height="200" loading="lazy" alt="The Ram-Ming icon: a RAM stick.">
         <img src="storm.svg" width="200" height="200" loading="lazy" alt="The Sys-Torming logo: a storm cloud with lightning.">
         <img src="rec.svg" width="200" height="200" loading="lazy" alt="The Rec-Koning logo: a round recorder sign with sound inside it.">
+        <img src="cap.svg" width="200" height="200" loading="lazy" alt="The Cap-Turing logo: a viewfinder on a purple badge.">
       </div>
       <h2>Free, and the code is open</h2>
       <p class="lede">The apps send nothing about you to anyone. Only <span class="nb">Com-Manding</span> goes online, to ask GitHub what is new.</p>
@@ -259,6 +296,7 @@
         <a class="btn chamfer ram" href="https://github.com/ATLAS-XV/Ram-Ming"><span><b class="steel">Ram-Ming on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer sys" href="https://github.com/ATLAS-XV/Sys-Torming"><span><b class="steel">Sys-Torming on GitHub</b><span>MIT licence, C#</span></span></a>
         <a class="btn chamfer rec" href="https://github.com/ATLAS-XV/Rec-Koning"><span><b class="steel">Rec-Koning on GitHub</b><span>MIT licence, C#</span></span></a>
+        <a class="btn chamfer cap" href="https://github.com/ATLAS-XV/Cap-Turing"><span><b class="steel">Cap-Turing on GitHub</b><span>MIT licence, C#</span></span></a>
       </div>
     </div>
   </section>
@@ -296,7 +334,14 @@
       <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/LICENSE">MIT licence</a></li>
       <li><a href="https://github.com/ATLAS-XV/Rec-Koning/blob/main/TRADEMARKS.md">Name and logo</a></li>
     </ul>
-    <p><span class="nb">Com-Manding</span>, <span class="nb">Ram-Ming</span>, <span class="nb">Sys-Torming</span> and <span class="nb">Rec-Koning</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
+    <ul>
+      <li><span class="nb">Cap-Turing</span></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing#privacy">Privacy</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/blob/main/LICENSE">MIT licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/Cap-Turing/blob/main/TRADEMARKS.md">Name and logo</a></li>
+    </ul>
+    <p><span class="nb">Com-Manding</span>, <span class="nb">Ram-Ming</span>, <span class="nb">Sys-Torming</span>, <span class="nb">Rec-Koning</span> and <span class="nb">Cap-Turing</span> are hobby projects by ATLAS-XV and betas. They come as they are, without warranty of any kind. They are not from Microsoft, NVIDIA, AMD, Intel or GitHub and not approved by them. Windows is a trademark of Microsoft. The code and the picture of the ships were made with the help of AI tools.</p>
   </div>
 </footer>
 <script src="demo.js"></script>
