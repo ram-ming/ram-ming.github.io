@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sculpt-Ing: a skill that teaches Claude to make 3D in Blender</title>
+<meta name="description" content="A free skill for Claude Code. It teaches Claude to make 3D in Blender as a character artist does: sculpting, baked textures, skeletons, motions and files ready for games.">
+<meta name="theme-color" content="#0D1115">
+<link rel="canonical" href="https://darkhorizonproject.com/sculpt-ing/">
+<link rel="icon" href="../sculpt.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DarkHorizon Project">
+<meta property="og:title" content="Sculpt-Ing">
+<meta property="og:description" content="A free skill that teaches Claude to make 3D in Blender.">
+<meta property="og:url" content="https://darkhorizonproject.com/sculpt-ing/">
+<meta property="og:image" content="https://darkhorizonproject.com/sculpt-ing/social.jpg">
+<meta property="og:image:alt" content="One piece of armour in three stages, from a rough block to black steel and leather.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../side.css">
+</head>
+<body class="scu">
+<!-- projects -->
+<a class="dh-skip" href="#top">Skip to the page</a>
+<div class="dh-bar"><a href="../"><img src="../mark.svg?v=3" width="36" height="36" alt="">DarkHorizon Project</a><button type="button" popovertarget="projects">Projects</button></div>
+<nav class="dh-side" id="projects" popover aria-label="All projects">
+  <a class="dh-brand" href="../" aria-label="DarkHorizon Project, the front page"><img src="../mark.svg?v=3" width="44" height="44" alt=""><span>DarkHorizon<br>Project<small>For limitless minds</small></span></a>
+  <button class="dh-open" type="button" popovertarget="projects" aria-label="Show the names"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v3H3zM3 10.500h18v3H3zM3 16h18v3H3z"/></svg></button>
+  <b>Play</b>
+  <ul>
+    <li><a class="dh-kw" href="../knightwalker/" title="Knightwalker"><img src="../knightwalker/favicon.png" width="32" height="32" alt=""><span>Knightwalker</span></a></li>
+  </ul>
+  <b>Learn</b>
+  <ul>
+    <li><a class="dh-code" href="../dark-horizon-code/" title="Dark Horizon Code"><img src="../dark-horizon-code/icon.png" width="32" height="32" alt=""><span>Dark Horizon Code</span></a></li>
+  </ul>
+  <b><a href="../apps/">Apps for Windows</a></b>
+  <ul>
+    <li><a class="dh-com" href="../com-manding/" title="Com-Manding"><img src="../com.svg" width="32" height="32" alt=""><span>Com-Manding</span></a></li>
+    <li><a class="dh-ram" href="../ram-ming/" title="Ram-Ming"><img src="../ram.svg" width="32" height="32" alt=""><span>Ram-Ming</span></a></li>
+    <li><a class="dh-sys" href="../sys-torming/" title="Sys-Torming"><img src="../storm.svg" width="32" height="32" alt=""><span>Sys-Torming</span></a></li>
+    <li><a class="dh-rec" href="../rec-koning/" title="Rec-Koning"><img src="../rec.svg" width="32" height="32" alt=""><span>Rec-Koning</span></a></li>
+    <li><a class="dh-cap" href="../cap-turing/" title="Cap-Turing"><img src="../cap.svg" width="32" height="32" alt=""><span>Cap-Turing</span></a></li>
+    <li><a class="dh-mis" href="../missile-ing/" title="Missile-Ing"><img src="../missile.svg" width="32" height="32" alt=""><span>Missile-Ing</span></a></li>
+  </ul>
+  <b>Make</b>
+  <ul>
+    <li><a class="dh-ani" href="../animations/" title="DarkHorizon Animations"><img src="../motion.svg" width="32" height="32" alt=""><span>Animations</span></a></li>
+    <li><a class="dh-scu" href="../sculpt-ing/" aria-current="page" title="Sculpt-Ing"><img src="../sculpt.svg" width="32" height="32" alt=""><span>Sculpt-Ing</span></a></li>
+  </ul>
+  <a class="dh-git" href="https://github.com/ATLAS-XV" title="ATLAS-XV on GitHub"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8.600 6.200 2.800 12l5.800 5.800 1.900-1.900L6.600 12l3.900-3.900zM15.400 6.200l-1.900 1.900 3.900 3.900-3.900 3.900 1.900 1.900 5.800-5.800z"/></svg><span>ATLAS-XV on GitHub</span></a>
+</nav>
+<!-- /projects -->
+<div class="page">
+<main id="top">
+  <div class="hero stack">
+    <div class="wrap">
+      <div>
+        <h1>Teach Claude <span>to sculpt</span></h1>
+        <p class="lede"><span class="nb">Sculpt-Ing</span> is a skill for Claude Code. With it, Claude makes 3D in Blender the way a character artist does: it writes the scripts, looks at the pictures they give, and corrects itself.</p>
+      </div>
+      <div>
+        <p class="ask">Type this in Claude Code, in a terminal:</p>
+        <div class="line"><pre class="chamfer" tabindex="0" id="cmd">/plugin install ATLAS-XV/sculpt-ing</pre><button class="more chamfer" type="button" data-copy="cmd">Copy</button></div>
+        <p class="fine">You also need <a href="https://www.blender.org/">Blender</a>, which is free, and on Windows <a href="https://git-scm.com/">Git</a>. <a href="https://github.com/ATLAS-XV/sculpt-ing#install">Other ways to install</a>.</p>
+      </div>
+    </div>
+    <figure class="wrap">
+      <img class="chamfer" src="demo.png" width="1260" height="420" alt="One piece of armour in three stages: a rough block, a detailed sculpt, and the finished piece in black steel and leather.">
+      <figcaption>The example that comes with it, made by a script in about a minute without a graphics card: the block, the sculpt with 312,000 triangles, and the finished piece with 680, plus the hair.</figcaption>
+    </figure>
+  </div>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Then just ask</h2>
+      <ul class="modes">
+        <li class="chamfer"><h3>From a drawing</h3><p>“Make a model from this drawing.” Characters, creatures, armour, clothes, weapons, hair.</p></li>
+        <li class="chamfer"><h3>Surfaces</h3><p>Unwrapping, baked textures, skin, cloth, leather, metal, eyes and light.</p></li>
+        <li class="chamfer"><h3>Motion</h3><p>“Rig this character.” “The sword goes through the body, fix it.” Skeletons, weights, and motions that it measures for jumps and sliding feet.</p></li>
+        <li class="chamfer"><h3>For your game</h3><p>It opens the finished GLB or FBX again and looks for missing textures and bad weights before it calls it done.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <h2>What it cannot do</h2>
+        <ul class="plain">
+          <li>Scripts sculpt, they do not draw by hand. Armour, cloth, props and stylised creatures come out well. A realistic likeness of a person does not</li>
+          <li>Cloth moves with the skeleton only. There is no simulation in the files</li>
+          <li>The files were tried in Blender and in the browser, not in Unity or Unreal</li>
+          <li>It was tried with Blender 5.3 on Windows. macOS and Linux should work but were not tried</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Free for any use</h2>
+        <p class="lede">Everything is released under CC0 1.0, and the scripts also under the GNU GPL, if you prefer that. What you make with it is yours.</p>
+        <a class="btn chamfer" href="https://github.com/ATLAS-XV/sculpt-ing"><span><b class="steel">See it on GitHub</b><span>CC0, Python for Blender</span></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul>
+      <li><a href="https://github.com/ATLAS-XV/sculpt-ing/issues">Report a mistake</a></li>
+      <li><a href="https://github.com/ATLAS-XV/sculpt-ing/blob/main/LICENSE">Licence</a></li>
+      <li><a href="https://github.com/ATLAS-XV/sculpt-ing#where-it-comes-from">Where it comes from</a></li>
+    </ul>
+    <p>This is an independent hobby project by ATLAS-XV. It is not made, sponsored or endorsed by Anthropic or the Blender Foundation. Claude and Claude Code are trademarks of Anthropic, and Blender of the Blender Foundation. It comes without warranty of any kind.</p>
+  </div>
+</footer>
+</div>
+<script>
+document.querySelector('[data-copy]').addEventListener('click', async e => {
+  const b = e.currentTarget, text = document.getElementById(b.dataset.copy);
+  try { await navigator.clipboard.writeText(text.textContent); b.textContent = 'Copied'; }
+  catch { getSelection().selectAllChildren(text); b.textContent = 'Press Ctrl+C'; }
+  setTimeout(() => b.textContent = 'Copy', 2500);
+});
+</script>
+<script src="../hole.js" defer></script>
+</body>
+</html>

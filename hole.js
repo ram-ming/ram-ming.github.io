@@ -2,6 +2,8 @@
 // Light bends as in the solution of Schwarzschild (rs = 1). While the camera stands still the path of a ray
 // does not change, so it is worked out once, into a map, and each picture only turns the disk.
 (() => {
+// data-look on the script: "front" puts the hole beside the title and lets it shine, "ember" makes its ring red.
+const look = document.currentScript ? document.currentScript.dataset.look : '', front = look === 'front';
 const VERT = `#version 300 es
 void main(){ vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }`;
 
@@ -71,11 +73,12 @@ void main(){
   a = hit; b = vec4(third, float(n), fell || n==3 ? 0.0 : stars(dir, dx, dy)); }`;
 
 const SCENE = `${HEAD}
-uniform sampler2D ma, mb, disk; uniform vec2 size, center; uniform float time, radius, roll, sky, hue; out vec4 o;
+uniform sampler2D ma, mb, disk; uniform vec2 size, center; uniform float time, radius, roll, sky, hue, ember; out vec4 o;
 // The colours of the apps around the ring, pale, and slowly going round.
 const vec3 HUE[6] = vec3[6](vec3(1.0,.353,.149), vec3(1.0,.769,0.0), vec3(.18,.902,.784), vec3(.22,.659,1.0), vec3(.773,.42,1.0), vec3(1.0,.251,.325));
 vec3 tint(float turn){ float h = fract(turn + time/150.0) * 6.0; int i = int(h) % 6;
-  return mix(vec3(1.0), mix(HUE[i], HUE[(i+1)%6], smoothstep(0.0, 1.0, fract(h))) * 1.25, hue); }
+  vec3 c = mix(HUE[i], HUE[(i+1)%6], smoothstep(0.0, 1.0, fract(h))) * 1.25;
+  return mix(vec3(1.0), mix(c, vec3(1.35, 0.26, 0.13), ember), hue); }
 vec4 layer(vec2 p, vec2 s){
   float r = length(p), x = (r - R_IN) / (R_OUT - R_IN), phi = atan(p.y, p.x) / TAU;
   // Derivatives without the seam of the angle, or a line would show in the disk.
@@ -138,8 +141,8 @@ void main(){ vec2 uv = gl_FragCoord.xy / size;
 const canvas = document.createElement('canvas');
 canvas.setAttribute('aria-hidden', 'true');
 canvas.className = 'hole';
-// Behind everything, and still while the page moves.
-canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none';
+// Behind everything, beside the list of projects, and still while the page moves.
+canvas.style.cssText = 'position:fixed;top:0;left:var(--dh-left,0px);width:calc(100% - var(--dh-left,0px));height:100vh;height:100lvh;z-index:-1;pointer-events:none';
 
 function createHole() {
   // No graphics card, no hole: on the processor it would only make the page slow.
@@ -216,21 +219,22 @@ function createHole() {
     canvas.width = w; canvas.height = h;
     const q = [Math.ceil(w / 4), Math.ceil(h / 4)], e = [Math.ceil(w / 12), Math.ceil(h / 12)];
     bufs = { w, h, map: target(w, h, 2, gl.RGBA32F, gl.NEAREST), scene: target(w, h), a1: target(...q), a2: target(...q), b1: target(...e), b2: target(...e) };
-    const r = Math.min(w / 5.6, h / 4.1);
-    view = { center: [w * (w > 760 ? .5 : .56), h * (1 - .47)], radius: r, roll: .3 };
+    const wide = w > 760, r = front && wide ? Math.min(w / 4.9, h / 3.5) : Math.min(w / 5.6, h / 4.1);
+    view = { center: [w * (!wide ? .56 : front ? .7 : .5), h * (1 - (front ? wide ? .44 : .3 : .47))], radius: r, roll: .3 };
     draw(prog.map, bufs.map, {}, view);
   };
 
   // Brightest at the top of the page, fainter where there is more to read. More than this, and the small
   // grey text would fall below a contrast of 4.5 to 1 on the brightest spot of the disk.
-  const wanted = () => .135 + .04 * Math.max(0, 1 - scrollY / (innerHeight * .8));
+  // On the front page the title has a shade of its own behind it, so there the hole may shine until you scroll.
+  const wanted = () => .135 + (front ? .6 : .04) * Math.max(0, 1 - scrollY / (innerHeight * (front ? .6 : .8)));
 
   const frame = now => {
     fit();
     const step = Math.min(100, now - (last || now)); last = now;
     if (!calm.matches) clock += step / 1000;
     gain = calm.matches ? wanted() : gain + (wanted() - gain) * (1 - Math.exp(-step / 500));
-    const { a1, a2, b1, b2 } = bufs, all = { time: clock, sky: gain * .8, gain, hue: .72, dark: 1, ...view };
+    const { a1, a2, b1, b2 } = bufs, all = { time: clock, sky: gain * .8, gain, hue: look === 'ember' ? .97 : .72, ember: look === 'ember' ? 1 : 0, dark: 1, ...view };
     draw(prog.scene, bufs.scene, { ma: bufs.map.tex[0], mb: bufs.map.tex[1], disk }, all);
     draw(prog.blur, a1, { src: bufs.scene.tex[0] }, { dir: [1 / a1.w, 0], cutoff: .35 });
     draw(prog.blur, a2, { src: a1.tex[0] }, { dir: [0, 1 / a1.h], cutoff: 0 });

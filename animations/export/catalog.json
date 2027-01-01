@@ -1,0 +1,1064 @@
+[
+  {
+    "name": "Jump_Full",
+    "category": "Base Move",
+    "duration": 2.8,
+    "frames": 84,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Jump_Full.fbx"
+  },
+  {
+    "name": "Jump_Ninja_Air",
+    "category": "Base Move",
+    "duration": 2.033,
+    "frames": 61,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Jump_Ninja_Air.fbx"
+  },
+  {
+    "name": "Jump_Ninja_Land",
+    "category": "Base Move",
+    "duration": 1.3,
+    "frames": 39,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Jump_Ninja_Land.fbx"
+  },
+  {
+    "name": "Dodge_F",
+    "category": "Base Move",
+    "duration": 1.6,
+    "frames": 48,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/Dodge_F.fbx"
+  },
+  {
+    "name": "Slide_Start",
+    "category": "Base Move",
+    "duration": 0.867,
+    "frames": 26,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Slide_Start.fbx"
+  },
+  {
+    "name": "Slide_Loop",
+    "category": "Base Move",
+    "duration": 2.033,
+    "frames": 61,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Slide_Loop.fbx"
+  },
+  {
+    "name": "Slide_Exit",
+    "category": "Base Move",
+    "duration": 0.533,
+    "frames": 16,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Slide_Exit.fbx"
+  },
+  {
+    "name": "Climb_Up",
+    "category": "Base Move",
+    "duration": 1.6,
+    "frames": 48,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Climb_Up.fbx"
+  },
+  {
+    "name": "Idle_Fold",
+    "category": "Base Move",
+    "duration": 2.533,
+    "frames": 76,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Idle_Fold.fbx"
+  },
+  {
+    "name": "Walk_Carry",
+    "category": "Base Move",
+    "duration": 2.033,
+    "frames": 61,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Walk_Carry.fbx"
+  },
+  {
+    "name": "OH_Attack_02",
+    "category": "One Hand Base",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Attack_02.fbx"
+  },
+  {
+    "name": "OH_Attack_03",
+    "category": "One Hand Base",
+    "duration": 3.3,
+    "frames": 99,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Attack_03.fbx"
+  },
+  {
+    "name": "OH_Attack_Heavy",
+    "category": "One Hand Base",
+    "duration": 4.7,
+    "frames": 141,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Attack_Heavy.fbx"
+  },
+  {
+    "name": "OH_Block",
+    "category": "One Hand Base",
+    "duration": 0.8,
+    "frames": 24,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Block.fbx"
+  },
+  {
+    "name": "OH_Parry",
+    "category": "One Hand Base",
+    "duration": 0.733,
+    "frames": 22,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Parry.fbx"
+  },
+  {
+    "name": "OH_Recover",
+    "category": "One Hand Base",
+    "duration": 0.667,
+    "frames": 20,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Recover.fbx"
+  },
+  {
+    "name": "TH_Attack_02",
+    "category": "Two Hand Base",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": false,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Attack_02.fbx"
+  },
+  {
+    "name": "TH_Attack_03",
+    "category": "Two Hand Base",
+    "duration": 3.3,
+    "frames": 99,
+    "loop": false,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Attack_03.fbx"
+  },
+  {
+    "name": "TH_Attack_Heavy",
+    "category": "Two Hand Base",
+    "duration": 4.7,
+    "frames": 141,
+    "loop": false,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Attack_Heavy.fbx"
+  },
+  {
+    "name": "TH_Block",
+    "category": "Two Hand Base",
+    "duration": 0.8,
+    "frames": 24,
+    "loop": false,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Block.fbx"
+  },
+  {
+    "name": "GU_Attack_02",
+    "category": "Two Hand Up",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": false,
+    "weapon": "great",
+    "fbx": "fbx/GU_Attack_02.fbx"
+  },
+  {
+    "name": "GU_Attack_03",
+    "category": "Two Hand Up",
+    "duration": 3.3,
+    "frames": 99,
+    "loop": false,
+    "weapon": "great",
+    "fbx": "fbx/GU_Attack_03.fbx"
+  },
+  {
+    "name": "GU_Attack_Heavy",
+    "category": "Two Hand Up",
+    "duration": 4.7,
+    "frames": 141,
+    "loop": false,
+    "weapon": "great",
+    "fbx": "fbx/GU_Attack_Heavy.fbx"
+  },
+  {
+    "name": "GU_Block",
+    "category": "Two Hand Up",
+    "duration": 0.8,
+    "frames": 24,
+    "loop": false,
+    "weapon": "great",
+    "fbx": "fbx/GU_Block.fbx"
+  },
+  {
+    "name": "OU_Attack_02",
+    "category": "One Hand Up",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": false,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Attack_02.fbx"
+  },
+  {
+    "name": "OU_Attack_03",
+    "category": "One Hand Up",
+    "duration": 3.3,
+    "frames": 99,
+    "loop": false,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Attack_03.fbx"
+  },
+  {
+    "name": "OU_Attack_Heavy",
+    "category": "One Hand Up",
+    "duration": 4.7,
+    "frames": 141,
+    "loop": false,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Attack_Heavy.fbx"
+  },
+  {
+    "name": "OU_Block",
+    "category": "One Hand Up",
+    "duration": 0.8,
+    "frames": 24,
+    "loop": false,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Block.fbx"
+  },
+  {
+    "name": "Shield_Block",
+    "category": "One Hand Base",
+    "duration": 2.533,
+    "frames": 76,
+    "loop": true,
+    "weapon": "shield",
+    "fbx": "fbx/Shield_Block.fbx"
+  },
+  {
+    "name": "Shield_Bash",
+    "category": "One Hand Base",
+    "duration": 0.867,
+    "frames": 26,
+    "loop": false,
+    "weapon": "shield",
+    "fbx": "fbx/Shield_Bash.fbx"
+  },
+  {
+    "name": "Shield_Dash",
+    "category": "One Hand Base",
+    "duration": 1.4,
+    "frames": 42,
+    "loop": false,
+    "weapon": "shield",
+    "fbx": "fbx/Shield_Dash.fbx"
+  },
+  {
+    "name": "Shield_Break",
+    "category": "One Hand Base",
+    "duration": 1.1,
+    "frames": 33,
+    "loop": false,
+    "weapon": "shield",
+    "fbx": "fbx/Shield_Break.fbx"
+  },
+  {
+    "name": "LN_Idle",
+    "category": "Lantern",
+    "duration": 2.533,
+    "frames": 76,
+    "loop": true,
+    "weapon": "lantern",
+    "fbx": "fbx/LN_Idle.fbx"
+  },
+  {
+    "name": "Hit_B",
+    "category": "Hit",
+    "duration": 0.667,
+    "frames": 20,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Hit_B.fbx"
+  },
+  {
+    "name": "OH_Hit_B",
+    "category": "One Hand Base",
+    "duration": 0.667,
+    "frames": 20,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Hit_B.fbx"
+  },
+  {
+    "name": "GetUp_F",
+    "category": "Death",
+    "duration": 1.4,
+    "frames": 42,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/GetUp_F.fbx"
+  },
+  {
+    "name": "NPC_Yes",
+    "category": "NPC",
+    "duration": 1.2,
+    "frames": 36,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/NPC_Yes.fbx"
+  },
+  {
+    "name": "NPC_No",
+    "category": "NPC",
+    "duration": 1.6,
+    "frames": 48,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/NPC_No.fbx"
+  },
+  {
+    "name": "Action_Chest",
+    "category": "Action",
+    "duration": 1.2,
+    "frames": 36,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Action_Chest.fbx"
+  },
+  {
+    "name": "Action_Throw",
+    "category": "Action",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Action_Throw.fbx"
+  },
+  {
+    "name": "Action_Chop",
+    "category": "Action",
+    "duration": 1.0,
+    "frames": 30,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Action_Chop.fbx"
+  },
+  {
+    "name": "NPC_Drink",
+    "category": "NPC",
+    "duration": 1.367,
+    "frames": 41,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/NPC_Drink.fbx"
+  },
+  {
+    "name": "EN_Idle",
+    "category": "Enemy",
+    "duration": 1.367,
+    "frames": 41,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/EN_Idle.fbx"
+  },
+  {
+    "name": "EN_Walk_F",
+    "category": "Enemy",
+    "duration": 1.367,
+    "frames": 41,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/EN_Walk_F.fbx"
+  },
+  {
+    "name": "EN_Attack_01",
+    "category": "Enemy",
+    "duration": 1.833,
+    "frames": 55,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/EN_Attack_01.fbx"
+  },
+  {
+    "name": "EN_Attack_02",
+    "category": "Enemy",
+    "duration": 1.4,
+    "frames": 42,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/EN_Attack_02.fbx"
+  },
+  {
+    "name": "EN_Hit_F",
+    "category": "Enemy",
+    "duration": 0.6,
+    "frames": 18,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/EN_Hit_F.fbx"
+  },
+  {
+    "name": "DB_Attack_03",
+    "category": "Double Blade",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": false,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Attack_03.fbx"
+  },
+  {
+    "name": "SP_Attack_02",
+    "category": "Spear",
+    "duration": 1.067,
+    "frames": 32,
+    "loop": false,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Attack_02.fbx"
+  },
+  {
+    "name": "SP_Attack_Heavy",
+    "category": "Spear",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": false,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Attack_Heavy.fbx"
+  },
+  {
+    "name": "Idle",
+    "category": "Base Move",
+    "duration": 2.5,
+    "frames": 75,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Idle.fbx"
+  },
+  {
+    "name": "Walk_F",
+    "category": "Base Move",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Walk_F.fbx"
+  },
+  {
+    "name": "Run_F",
+    "category": "Base Move",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Run_F.fbx"
+  },
+  {
+    "name": "Sprint_F",
+    "category": "Base Move",
+    "duration": 0.667,
+    "frames": 20,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Sprint_F.fbx"
+  },
+  {
+    "name": "Crouch_Idle",
+    "category": "Base Move",
+    "duration": 2.933,
+    "frames": 88,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Crouch_Idle.fbx"
+  },
+  {
+    "name": "Crouch_Walk_F",
+    "category": "Base Move",
+    "duration": 2.0,
+    "frames": 60,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Crouch_Walk_F.fbx"
+  },
+  {
+    "name": "Jump_Start",
+    "category": "Base Move",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Jump_Start.fbx"
+  },
+  {
+    "name": "Jump_Air",
+    "category": "Base Move",
+    "duration": 2.5,
+    "frames": 75,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Jump_Air.fbx"
+  },
+  {
+    "name": "Jump_Land",
+    "category": "Base Move",
+    "duration": 1.267,
+    "frames": 38,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Jump_Land.fbx"
+  },
+  {
+    "name": "Roll_F",
+    "category": "Base Move",
+    "duration": 1.467,
+    "frames": 44,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Roll_F.fbx"
+  },
+  {
+    "name": "Idle_Combat",
+    "category": "Base Move",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": "1h",
+    "fbx": "fbx/Idle_Combat.fbx"
+  },
+  {
+    "name": "OH_Idle",
+    "category": "One Hand Base",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Idle.fbx"
+  },
+  {
+    "name": "OH_Attack_01",
+    "category": "One Hand Base",
+    "duration": 1.533,
+    "frames": 46,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Attack_01.fbx"
+  },
+  {
+    "name": "TH_Idle",
+    "category": "Two Hand Base",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Idle.fbx"
+  },
+  {
+    "name": "TH_Attack_01",
+    "category": "Two Hand Base",
+    "duration": 1.533,
+    "frames": 46,
+    "loop": false,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Attack_01.fbx"
+  },
+  {
+    "name": "GU_Idle",
+    "category": "Two Hand Up",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": "great",
+    "fbx": "fbx/GU_Idle.fbx"
+  },
+  {
+    "name": "GU_Attack_01",
+    "category": "Two Hand Up",
+    "duration": 1.533,
+    "frames": 46,
+    "loop": false,
+    "weapon": "great",
+    "fbx": "fbx/GU_Attack_01.fbx"
+  },
+  {
+    "name": "OU_Idle",
+    "category": "One Hand Up",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Idle.fbx"
+  },
+  {
+    "name": "OU_Attack_01",
+    "category": "One Hand Up",
+    "duration": 1.533,
+    "frames": 46,
+    "loop": false,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Attack_01.fbx"
+  },
+  {
+    "name": "MG_Idle",
+    "category": "Magic",
+    "duration": 2.1,
+    "frames": 63,
+    "loop": true,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Idle.fbx"
+  },
+  {
+    "name": "MG_Cast",
+    "category": "Magic",
+    "duration": 0.5,
+    "frames": 15,
+    "loop": false,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Cast.fbx"
+  },
+  {
+    "name": "MG_Cast_AOE",
+    "category": "Magic",
+    "duration": 0.533,
+    "frames": 16,
+    "loop": false,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Cast_AOE.fbx"
+  },
+  {
+    "name": "MG_Cast_Self",
+    "category": "Magic",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": false,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Cast_Self.fbx"
+  },
+  {
+    "name": "TC_Idle",
+    "category": "Torch",
+    "duration": 1.267,
+    "frames": 38,
+    "loop": true,
+    "weapon": "torch",
+    "fbx": "fbx/TC_Idle.fbx"
+  },
+  {
+    "name": "Hit_F",
+    "category": "Hit",
+    "duration": 0.6,
+    "frames": 18,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Hit_F.fbx"
+  },
+  {
+    "name": "Hit_L",
+    "category": "Hit",
+    "duration": 0.6,
+    "frames": 18,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Hit_L.fbx"
+  },
+  {
+    "name": "OH_Hit_F",
+    "category": "One Hand Base",
+    "duration": 0.6,
+    "frames": 18,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Hit_F.fbx"
+  },
+  {
+    "name": "Death_F",
+    "category": "Death",
+    "duration": 1.6,
+    "frames": 48,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Death_F.fbx"
+  },
+  {
+    "name": "OH_Death",
+    "category": "One Hand Base",
+    "duration": 1.6,
+    "frames": 48,
+    "loop": false,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Death.fbx"
+  },
+  {
+    "name": "NPC_Talk",
+    "category": "NPC",
+    "duration": 2.933,
+    "frames": 88,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/NPC_Talk.fbx"
+  },
+  {
+    "name": "NPC_Sit",
+    "category": "NPC",
+    "duration": 1.667,
+    "frames": 50,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/NPC_Sit.fbx"
+  },
+  {
+    "name": "NPC_Sit_Enter",
+    "category": "NPC",
+    "duration": 1.3,
+    "frames": 39,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/NPC_Sit_Enter.fbx"
+  },
+  {
+    "name": "NPC_Sit_Exit",
+    "category": "NPC",
+    "duration": 1.033,
+    "frames": 31,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/NPC_Sit_Exit.fbx"
+  },
+  {
+    "name": "NPC_Sit_Talk",
+    "category": "NPC",
+    "duration": 2.933,
+    "frames": 88,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/NPC_Sit_Talk.fbx"
+  },
+  {
+    "name": "Action_Pickup",
+    "category": "Action",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Action_Pickup.fbx"
+  },
+  {
+    "name": "Action_Push",
+    "category": "Action",
+    "duration": 2.667,
+    "frames": 80,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Action_Push.fbx"
+  },
+  {
+    "name": "Action_Open",
+    "category": "Action",
+    "duration": 2.0,
+    "frames": 60,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Action_Open.fbx"
+  },
+  {
+    "name": "Action_Cheer",
+    "category": "Action",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/Action_Cheer.fbx"
+  },
+  {
+    "name": "Action_Punch_Enter",
+    "category": "Action",
+    "duration": 0.867,
+    "frames": 26,
+    "loop": false,
+    "weapon": null,
+    "fbx": "fbx/Action_Punch_Enter.fbx"
+  },
+  {
+    "name": "DB_Attack_01",
+    "category": "Double Blade",
+    "duration": 0.8,
+    "frames": 24,
+    "loop": false,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Attack_01.fbx"
+  },
+  {
+    "name": "DB_Attack_02",
+    "category": "Double Blade",
+    "duration": 0.867,
+    "frames": 26,
+    "loop": false,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Attack_02.fbx"
+  },
+  {
+    "name": "SP_Attack_01",
+    "category": "Spear",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": false,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Attack_01.fbx"
+  },
+  {
+    "name": "DeadPose_F",
+    "category": "Death",
+    "duration": 0.067,
+    "frames": 2,
+    "loop": true,
+    "weapon": null,
+    "fbx": "fbx/DeadPose_F.fbx"
+  },
+  {
+    "name": "OH_Walk_F",
+    "category": "One Hand Base",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Walk_F.fbx"
+  },
+  {
+    "name": "OH_Run_F",
+    "category": "One Hand Base",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "1h",
+    "fbx": "fbx/OH_Run_F.fbx"
+  },
+  {
+    "name": "TH_Walk_F",
+    "category": "Two Hand Base",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Walk_F.fbx"
+  },
+  {
+    "name": "TH_Run_F",
+    "category": "Two Hand Base",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "2h",
+    "fbx": "fbx/TH_Run_F.fbx"
+  },
+  {
+    "name": "GU_Walk_F",
+    "category": "Two Hand Up",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "great",
+    "fbx": "fbx/GU_Walk_F.fbx"
+  },
+  {
+    "name": "GU_Run_F",
+    "category": "Two Hand Up",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "great",
+    "fbx": "fbx/GU_Run_F.fbx"
+  },
+  {
+    "name": "OU_Walk_F",
+    "category": "One Hand Up",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Walk_F.fbx"
+  },
+  {
+    "name": "OU_Run_F",
+    "category": "One Hand Up",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "1h_up",
+    "fbx": "fbx/OU_Run_F.fbx"
+  },
+  {
+    "name": "MG_Walk_F",
+    "category": "Magic",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Walk_F.fbx"
+  },
+  {
+    "name": "MG_Run_F",
+    "category": "Magic",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "magic",
+    "fbx": "fbx/MG_Run_F.fbx"
+  },
+  {
+    "name": "TC_Walk_F",
+    "category": "Torch",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "torch",
+    "fbx": "fbx/TC_Walk_F.fbx"
+  },
+  {
+    "name": "TC_Run_F",
+    "category": "Torch",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "torch",
+    "fbx": "fbx/TC_Run_F.fbx"
+  },
+  {
+    "name": "LN_Walk_F",
+    "category": "Lantern",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "lantern",
+    "fbx": "fbx/LN_Walk_F.fbx"
+  },
+  {
+    "name": "LN_Run_F",
+    "category": "Lantern",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "lantern",
+    "fbx": "fbx/LN_Run_F.fbx"
+  },
+  {
+    "name": "BW_Idle",
+    "category": "Bow",
+    "duration": 2.5,
+    "frames": 75,
+    "loop": true,
+    "weapon": "bow",
+    "fbx": "fbx/BW_Idle.fbx"
+  },
+  {
+    "name": "BW_Walk_F",
+    "category": "Bow",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "bow",
+    "fbx": "fbx/BW_Walk_F.fbx"
+  },
+  {
+    "name": "BW_Run_F",
+    "category": "Bow",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "bow",
+    "fbx": "fbx/BW_Run_F.fbx"
+  },
+  {
+    "name": "SP_Idle",
+    "category": "Spear",
+    "duration": 2.5,
+    "frames": 75,
+    "loop": true,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Idle.fbx"
+  },
+  {
+    "name": "DB_Idle",
+    "category": "Double Blade",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Idle.fbx"
+  },
+  {
+    "name": "SP_Walk_F",
+    "category": "Spear",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Walk_F.fbx"
+  },
+  {
+    "name": "SP_Run_F",
+    "category": "Spear",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "spear",
+    "fbx": "fbx/SP_Run_F.fbx"
+  },
+  {
+    "name": "DB_Walk_F",
+    "category": "Double Blade",
+    "duration": 1.333,
+    "frames": 40,
+    "loop": true,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Walk_F.fbx"
+  },
+  {
+    "name": "DB_Run_F",
+    "category": "Double Blade",
+    "duration": 0.933,
+    "frames": 28,
+    "loop": true,
+    "weapon": "dual",
+    "fbx": "fbx/DB_Run_F.fbx"
+  },
+  {
+    "name": "BW_Shoot",
+    "category": "Bow",
+    "duration": 1.8,
+    "frames": 54,
+    "loop": false,
+    "weapon": "bow",
+    "fbx": "fbx/BW_Shoot.fbx"
+  },
+  {
+    "name": "BW_Reload",
+    "category": "Bow",
+    "duration": 1.4,
+    "frames": 42,
+    "loop": false,
+    "weapon": "bow",
+    "fbx": "fbx/BW_Reload.fbx"
+  }
+]

@@ -1,16 +1,27 @@
-# The website of Com-Manding, Ram-Ming, Sys-Torming, Rec-Koning, Cap-Turing and Missile-Ing
+# The website of DarkHorizon Project
 
 https://darkhorizonproject.com/
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The first page, for all apps |
-| `com-manding/index.html`, `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html`, `cap-turing/index.html`, `missile-ing/index.html` | One page for each app |
-| `site.css` | The look they share. `.com` is blue, `.ram` is orange, `.sys` is yellow, `.rec` is red, `.cap` is purple, `.mis` is teal |
+| `index.html` | The front page, for all projects |
+| `apps/index.html` | The page of the apps for Windows, with the live demos |
+| `com-manding/`, `ram-ming/`, `sys-torming/`, `rec-koning/`, `cap-turing/`, `missile-ing/` | One page for each app |
+| `dark-horizon-code/`, `animations/`, `sculpt-ing/` | One page for each of these projects. `animations/viewer/` plays the clips, with [three.js](https://threejs.org/) |
+| `knightwalker/` | The website of Knightwalker, as its own project makes it. **Do not change it here**, it is written over |
+| `side.html`, `side.css` | The list of all projects on the left of every page |
+| `side.py` | Puts that list into every page, and brings in the website of Knightwalker |
+| `site.css` | The look the pages share. Each project has a class with its colour |
 | `hole.js` | The black hole behind every page, in the colours of the apps. It stands still for people who switched animations off, and is left out without a graphics card |
 | `demo.js` | The live demos, with sample apps |
 | `apps.json` | The list of apps that Com-Manding shows. It asks for this file each time it is opened |
 
-**Every download button leads to Com-Manding**, which installs the apps. It finds new versions on GitHub by itself, so nothing here has to change after a release.
+**Every download button of the apps leads to Com-Manding**, which installs them. It finds new versions on GitHub by itself, so nothing here has to change after a release.
 
-**For a new app:** add it to `apps.json`, with a release file of a project of ATLAS-XV on GitHub, and give it a page of its own. `src/Core.cs` of Com-Manding says what each line may hold. One that breaks a rule is left out without a word, so open Com-Manding afterwards and look.
+**For a new project:** give it a page with the two lines `<!-- projects --><!-- /projects -->` after `<body>`, a line in `side.html` and a colour in `side.css`, then run `python side.py`. Show it on the front page too.
+
+**For a new app:** do the same, and add it to `apps.json`, with a release file of a project of ATLAS-XV on GitHub. `src/Core.cs` of Com-Manding says what each line may hold. One that breaks a rule is left out without a word, so open Com-Manding afterwards and look.
+
+**Knightwalker:** `.github/workflows/knightwalker.yml` looks four times a day whether its website has changed, and renews the copy here. To do it at once, run that workflow by hand on GitHub.
+
+Knightwalker and Dark Horizon Code are not open source: their pictures and texts belong to ATLAS-XV, and parts of Knightwalker to the people named in its credits. The animations and the picture of Sculpt-Ing are CC0.

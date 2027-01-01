@@ -1,0 +1,30 @@
+:root{color-scheme:dark;--sea:#101218;--hull:#151B21;--plate:#222B34;--line:#33404C;--foam:#F2F5F7;--mist:#9AA8B5;--motion:#9BE24A}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--hull);color:var(--foam);font:15px/1.4 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+body{display:grid;grid-template:"list view" minmax(0,1fr) "list bar" auto/270px minmax(0,1fr)}
+main{grid-area:view;position:relative;background:var(--sea)}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.now{position:absolute;left:20px;top:16px;pointer-events:none}
+.now strong{display:block;font:700 28px/1.1 Bahnschrift,"Roboto Condensed","Arial Narrow",sans-serif;font-stretch:75%}
+.now span{color:var(--mist)}
+.controls{grid-area:bar;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 20px;background:var(--hull)}
+label{display:flex;align-items:center;gap:8px;color:var(--mist)}
+button,select,input[type=search]{min-height:40px;border:0;background:var(--plate);color:var(--foam);font:inherit;padding:0 12px}
+button{cursor:pointer}
+button:hover,select:hover{background:#2C3742}
+#play{min-width:84px;background:var(--motion);color:#0C1604;font-weight:600}
+#play:hover{background:#B7F072}
+input{accent-color:var(--motion)}
+:focus-visible{outline:3px solid #4FA3DA;outline-offset:2px}
+aside{grid-area:list;overflow:auto;padding:16px 14px;border-right:1px solid var(--line);scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.search{flex-direction:column;align-items:stretch;gap:5px;margin-bottom:16px}
+.cat{margin-bottom:16px}
+.cat h2{margin:0 0 4px;font-size:14px;font-weight:600;color:var(--mist)}
+.clip{display:block;width:100%;min-height:34px;padding:0 10px;text-align:left;background:none}
+.clip.active{background:var(--motion);color:#0C1604;font-weight:600}
+@media (max-width:640px){
+  body{grid-template:"view" minmax(0,1fr) "bar" auto "list" 34%/minmax(0,1fr)}
+  aside{border:0;border-top:1px solid var(--line)}
+  .clip{min-height:42px}
+}
