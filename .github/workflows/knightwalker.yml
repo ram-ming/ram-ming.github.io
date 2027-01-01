@@ -1,0 +1,33 @@
+# The website of Knightwalker is made in its own project. Four times a day this looks whether it has changed there,
+# and brings the new one in here, under darkhorizonproject.com/knightwalker/.
+name: Knightwalker
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+concurrency: knightwalker
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bring in the newest website
+        run: |
+          git clone --quiet --depth 1 --branch gh-pages https://github.com/ATLAS-XV/knightwalker.git "$RUNNER_TEMP/knightwalker"
+          python3 side.py --knightwalker "$RUNNER_TEMP/knightwalker"
+          git add knightwalker
+          if git diff --cached --quiet; then echo 'Nothing new'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'The newest website of Knightwalker'
+          git push --quiet
+          # A push from here does not publish the pages by itself
+          gh api --silent -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      # GitHub stops a schedule after 60 quiet days, unless it is switched on again
+      - run: gh api --silent -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/knightwalker.yml/enable"
