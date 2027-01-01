@@ -132,7 +132,7 @@ button.p:disabled{cursor:default}
 section{padding-block:clamp(52px,7vw,92px)}
 section h2{font-size:clamp(36px,4.6vw,58px)}
 section>.wrap>p.lede{margin-top:16px;max-width:40em}
-.band{background:var(--deep-sea)}
+.band{background:#0B0F13B8}
 .modes{display:grid;gap:8px;margin:34px 0 0;padding:0;list-style:none}
 .modes li{background:var(--hull);display:grid;grid-template-columns:250px 1fr;gap:8px 32px;align-items:center;padding:22px 28px}
 .modes h3{font-size:28px;display:flex;align-items:center;gap:14px}

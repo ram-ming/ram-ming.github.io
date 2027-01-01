@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 240 240">
-  <path fill="#000000" d="M8 8h190l50 50v190H58L8 198z"/>
-  <path fill="#F4F1EA" d="M42 112c12-48 46-74 86-74s74 26 86 74c-18-30-48-46-86-46s-68 16-86 46z"/>
-  <ellipse cx="128" cy="134" rx="104" ry="18" fill="#F4F1EA"/>
-  <circle cx="128" cy="122" r="42" fill="#000000"/>
-  <path fill="#F4F1EA" d="M128 76a46 46 0 0 1 0 92 46 46 0 0 1 0-92zm0 8a38 38 0 0 0 0 76 38 38 0 0 0 0-76z"/>
-  <path fill="#F4F1EA" d="M30 136c20 14 56 22 98 22s78-8 98-22c-16 6-54 12-98 12s-82-6-98-12z"/>
-  <path fill="#D9D3C7" d="M58 158c16 20 40 32 70 32s54-12 70-32c-18 14-42 22-70 22s-52-8-70-22z"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 240 240"><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="0" x2="232" y2="0"><stop offset="0.00" stop-color="#FF7D8A"/><stop offset="0.20" stop-color="#FF8F6B"/><stop offset="0.40" stop-color="#FFD752"/><stop offset="0.60" stop-color="#71EEDA"/><stop offset="0.80" stop-color="#78C4FF"/><stop offset="1.00" stop-color="#D89AFF"/></linearGradient><path fill="#2C3742" d="M8 8h190l50 50v190H58L8 198z"/><path d="M15 15h180.100L241 60.900V241H60.900L15 195.100z"/><g fill="url(#g)" transform="rotate(-17 128 128) translate(-15.360 -19.360) scale(1.120)"><path d="M24 136C50 132 55 121 55 128A73 76 0 0 1 201 128C201 121 206 132 232 136L187 139A59 59 0 1 0 69 139z"/><path d="M60 146A70 68 0 0 0 196 146L187 146A60 55 0 0 1 69 146z" opacity=".85"/><path fill-rule="evenodd" d="M128 79a49 49 0 1 0 0 98 49 49 0 1 0 0-98zm0 5a44 44 0 1 1 0 88 44 44 0 1 1 0-88z"/><path fill="#000" d="M36 138Q128 109 220 138Q128 167 36 138z"/><path d="M22 138Q128 119 234 138Q128 157 22 138z"/></g></svg>

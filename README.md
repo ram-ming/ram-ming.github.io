@@ -7,6 +7,7 @@ https://darkhorizonproject.com/
 | `index.html` | The first page, for all apps |
 | `com-manding/index.html`, `ram-ming/index.html`, `sys-torming/index.html`, `rec-koning/index.html`, `cap-turing/index.html`, `missile-ing/index.html` | One page for each app |
 | `site.css` | The look they share. `.com` is blue, `.ram` is orange, `.sys` is yellow, `.rec` is red, `.cap` is purple, `.mis` is teal |
+| `hole.js` | The black hole behind every page, in the colours of the apps. It stands still for people who switched animations off, and is left out without a graphics card |
 | `demo.js` | The live demos, with sample apps |
 | `apps.json` | The list of apps that Com-Manding shows. It asks for this file each time it is opened |
 
