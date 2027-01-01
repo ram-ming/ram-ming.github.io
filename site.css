@@ -297,6 +297,13 @@ footer p{margin:0;max-width:62em}
 .pairs span{padding:24px 32px;font-size:18px}
 .pairs b{display:block;font-size:clamp(28px,3cqi,38px);color:var(--main);margin-bottom:8px}
 
+/* Where to write */
+.contact .split{align-items:center}
+.contact .lede{margin-bottom:0}
+.address{display:block;width:fit-content;max-width:100%;font-size:clamp(23px,3.1cqi,40px);line-height:1.2;color:var(--foam);overflow-wrap:anywhere;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:#FFD97A}
+.address:hover{color:#FFD97A}
+.contact .more{border:0;cursor:pointer;font:600 16px var(--text);margin-top:22px;min-width:178px}
+
 /* Dark Horizon Code: the ranks as a staircase that gets hotter */
 .ranks{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));align-items:end;margin:40px 0 0;padding:0;list-style:none}
 .ranks li{--n:0;display:flex;flex-direction:column;gap:6px;padding:12px 10px;min-height:calc(104px + var(--n)*22px);background:linear-gradient(color-mix(in srgb,var(--c) 34%,#0B0506),#0B0506);border-top:3px solid var(--c);line-height:1.25;font-size:15px}

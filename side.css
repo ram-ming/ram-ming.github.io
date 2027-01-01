@@ -15,10 +15,10 @@
 .dh-side svg{display:block;flex:none}
 .dh-side ul{list-style:none;margin:0;padding:0}
 .dh-side li{margin:0;padding:0}
-.dh-side li a,.dh-git{display:flex;align-items:center;gap:12px;min-height:42px;padding:4px 10px;white-space:nowrap;text-transform:uppercase;
+.dh-side li a,.dh-git,.dh-mail{display:flex;align-items:center;gap:12px;min-height:42px;padding:4px 10px;white-space:nowrap;text-transform:uppercase;
   clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,9px 100%,0 calc(100% - 9px))}
 .dh-side li img{width:30px;height:30px}
-.dh-side li a:hover,.dh-git:hover{background:var(--dh-plate);color:var(--dh-foam)}
+.dh-side li a:hover,.dh-git:hover,.dh-mail:hover{background:var(--dh-plate);color:var(--dh-foam)}
 .dh-side li a[aria-current]{background:var(--dh-main);color:var(--dh-on)}
 .dh-side a:focus-visible,.dh-side button:focus-visible,.dh-bar a:focus-visible,.dh-bar button:focus-visible{outline:3px solid #4FA3DA;outline-offset:-3px}
 .dh-side .dh-brand{display:flex;align-items:center;gap:12px;padding:0 10px;font-size:21px;line-height:1;text-transform:uppercase}
@@ -27,7 +27,8 @@
 .dh-side>b{display:block;margin:20px 0 5px;padding:0 10px;color:var(--dh-mist);font:600 14px/1.3 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;font-stretch:100%}
 .dh-side>b a{display:inline-block;padding:2px 0;border-bottom:1px solid var(--dh-line)}
 .dh-side>b a:hover,.dh-side>b a[aria-current]{color:var(--dh-foam);border-color:currentColor}
-.dh-side .dh-git{margin-top:auto;flex:none;color:var(--dh-mist);text-transform:none;font-size:17px;gap:15px;padding-left:13px}
+.dh-side .dh-mail{margin-top:auto}
+.dh-side :is(.dh-git,.dh-mail){flex:none;color:var(--dh-mist);text-transform:none;font-size:17px;gap:15px;padding-left:13px}
 .dh-open,.dh-bar button{border:0;cursor:pointer;color:inherit;background:var(--dh-plate);font:inherit}
 .dh-open{display:none}
 .dh-bar{display:none}

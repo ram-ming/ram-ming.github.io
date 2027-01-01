@@ -18,6 +18,8 @@ https://darkhorizonproject.com/
 
 **Every download button of the apps leads to Com-Manding**, which installs them. It finds new versions on GitHub by itself, so nothing here has to change after a release.
 
+**The address for visitors** is support@ at this domain. It stands in `#contact` of the front page, and Cloudflare sends what arrives there on to ATLAS-XV.
+
 **For a new project:** give it a page with the two lines `<!-- projects --><!-- /projects -->` after `<body>`, a line in `side.html` and a colour in `side.css`, then run `python side.py`. Show it on the front page too.
 
 **For a new app:** do the same, and add it to `apps.json`, with a release file of a project of ATLAS-XV on GitHub. `src/Core.cs` of Com-Manding says what each line may hold. One that breaks a rule is left out without a word, so open Com-Manding afterwards and look.
