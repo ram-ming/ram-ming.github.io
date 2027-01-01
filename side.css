@@ -45,9 +45,10 @@
   :root{--dh-left:256px}
   .dh-side{display:flex}
 }
-@media (min-width:1180px) and (max-height:760px){
+@media (min-width:1180px) and (max-height:830px){
   .dh-side>b{margin-top:12px}
   .dh-side li a{min-height:37px}.dh-side li img{width:27px;height:27px}
+  .dh-side :is(.dh-git,.dh-mail){min-height:33px}
 }
 @media (min-width:700px) and (max-width:1179.98px){
   :root{--dh-left:72px}
