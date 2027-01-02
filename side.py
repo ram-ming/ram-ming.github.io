@@ -1,4 +1,4 @@
-"""Puts side.html, the list of all projects, into every page, and count.html, which counts the visits.
+"""Puts side.html, the list of all projects, into every page, and count.html, which counts the visits and says so.
 Run it after you change one of them or add a page:
 
     python side.py
@@ -28,11 +28,13 @@ def put(path):
     main = 'main' if 'id="main"' in html else 'top'
     mine = re.sub(r' data-page="[^"]*"', '', side(root, 'none' if path.name == '404.html' else page)).replace('{main}', main)
     new = re.sub(re.escape(OPEN) + '.*?' + re.escape(CLOSE), lambda _: f'{OPEN}\n{mine}\n{CLOSE}', html, flags=re.S)
-    # The pages of Knightwalker promise "no tracking", so nobody is counted there.
-    if page != 'knightwalker':
-        new = re.sub(re.escape(COUNT) + '.*?' + re.escape(COUNTED) + '\n', '', new, flags=re.S)
-        count = (HERE / 'count.html').read_text('utf-8').strip()
-        new = new.replace('</body>', f'{COUNT}{count}{COUNTED}\n</body>')
+    # A page that counts visits says so at its bottom, so one without a bottom does not count.
+    # The pages of Knightwalker promise "no tracking", so nobody is counted there either.
+    new = re.sub(' *' + re.escape(COUNT) + '.*?' + re.escape(COUNTED) + '\n', '', new, flags=re.S)
+    if page != 'knightwalker' and '  </div>\n</footer>' in new:
+        words, script = (HERE / 'count.html').read_text('utf-8').strip().split('\n')
+        new = new.replace('  </div>\n</footer>', f'    {COUNT}{words}{COUNTED}\n  </div>\n</footer>')
+        new = new.replace('</body>', f'{COUNT}{script}{COUNTED}\n</body>')
     if new != html:
         path.write_text(new, 'utf-8', newline='\n')
     return True

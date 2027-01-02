@@ -10,7 +10,7 @@ https://darkhorizonproject.com/
 | `dark-horizon-code/`, `animations/`, `sculpt-ing/` | One page for each of these projects. `animations/viewer/` plays the clips, with [three.js](https://threejs.org/) |
 | `knightwalker/` | The website of Knightwalker, as its own project makes it. **Do not change it here**, it is written over |
 | `side.html`, `side.css` | The list of all projects on the left of every page |
-| `count.html` | Counts the visits, with Cloudflare Web Analytics and without cookies. It is not on the pages of Knightwalker, which promise "no tracking" |
+| `count.html` | Counts the visits, with Cloudflare Web Analytics and without cookies. Its first line, at the bottom of every counted page, says so to visitors. It is not on the pages of Knightwalker, which promise "no tracking", and not on `404.html` |
 | `side.py` | Puts that list and the counter into every page, and brings in the website of Knightwalker |
 | `site.css` | The look the pages share. Each project has a class with its colour |
 | `hole.js` | The black hole behind every page, in the colours of the apps. It stands still for people who switched animations off, and is left out without a graphics card |
