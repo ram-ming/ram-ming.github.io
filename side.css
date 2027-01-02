@@ -11,6 +11,8 @@
 .dh-top .dh-home img{width:40px;height:40px}
 .dh-top a{padding:12px 0;text-underline-offset:7px;text-decoration-thickness:2px}
 .dh-top a:hover,.dh-top a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+.dh-top .dh-insta{flex:none;display:grid;place-items:center;width:44px;height:44px;margin:0 -10px;padding:0}
+.dh-top .dh-insta:hover{color:#bcd8ff}
 .dh-top button{border:0;cursor:pointer;color:inherit;background:none;display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;padding:0}
 .dh-top button:hover{color:#bcd8ff}
 .dh-all{position:fixed;inset:64px 0 auto;width:100%;max-width:none;max-height:calc(100dvh - 64px);overflow:auto;border:0;padding:clamp(20px,3vw,44px) clamp(20px,4vw,64px) clamp(32px,4vw,64px);box-shadow:0 40px 80px #000}
@@ -30,8 +32,9 @@
 
 @media (max-width:900px){.dh-all:popover-open{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){
-  .dh-top{gap:16px;font-size:16px}
+  .dh-top{gap:clamp(6px,calc((100vw - 296px)/6),16px);font-size:16px}
   .dh-top .dh-wide{display:none}
   .dh-all:popover-open{grid-template-columns:minmax(0,1fr)}
 }
+@media (max-width:350px){.dh-top{font-size:15px}}
 @media print{.dh-top,.dh-all{display:none}}
