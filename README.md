@@ -9,11 +9,13 @@ https://darkhorizonproject.com/
 | `com-manding/`, `ram-ming/`, `sys-torming/`, `rec-koning/`, `cap-turing/`, `missile-ing/` | One page for each app |
 | `dark-horizon-code/`, `animations/`, `sculpt-ing/` | One page for each of these projects. `animations/viewer/` plays the clips, with [three.js](https://threejs.org/) |
 | `knightwalker/` | The website of Knightwalker, as its own project makes it. **Do not change it here**, it is written over |
-| `side.html`, `side.css` | The list of all projects on the left of every page |
+| `side.html`, `side.css` | The bar on top of every page, the panel with all projects that its button opens, and the letters |
 | `count.html` | Counts the visits, with Cloudflare Web Analytics and without cookies. It is not on the pages of Knightwalker, which promise "no tracking" |
-| `side.py` | Puts that list and the counter into every page, and brings in the website of Knightwalker |
+| `side.py` | Puts that bar and the counter into every page, and brings in the website of Knightwalker |
 | `site.css` | The look the pages share. Each project has a class with its colour |
-| `hole.js` | The black hole behind every page, in the colours of the apps. It stands still for people who switched animations off, and is left out without a graphics card |
+| `hole.js` | The black hole in the first screen: in the colours of the apps on the front page, in the colour of the project on its own page. It stands still for people who switched animations off, and is left out without a graphics card |
+| `name.js` | The small hole in the name on the front page, which bends the letters and follows the pointer |
+| `fonts/` | Archivo, under the SIL Open Font License |
 | `demo.js` | The live demos, with sample apps |
 | `apps.json` | The list of apps that Com-Manding shows. It asks for this file each time it is opened |
 

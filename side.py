@@ -48,7 +48,7 @@ def knightwalker(source):
     shutil.copytree(source, to, ignore=shutil.ignore_patterns('.git', '.nojekyll', '404.html'))
     for path in to.glob('*.html'):
         html = path.read_text('utf-8').replace(OLD, NEW)
-        html, heads = re.subn('</head>', '<link rel="stylesheet" href="../side.css">\n</head>', html, count=1)
+        html, heads = re.subn('</head>', '<link rel="stylesheet" href="../side.css?v=2">\n</head>', html, count=1)
         html, bodies = re.subn(r'(<body[^>]*>)', rf'\1\n{OPEN}{CLOSE}', html, count=1)
         if not heads or not bodies:
             sys.exit(f'{path.name} has changed too much: no head or body found')

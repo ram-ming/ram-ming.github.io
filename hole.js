@@ -1,9 +1,12 @@
-// A black hole behind the page, from DarkStar. It only decorates: without it the page is complete.
+// The black hole in the first screen of every page, from DarkStar. It only decorates: without it the page is complete.
 // Light bends as in the solution of Schwarzschild (rs = 1). While the camera stands still the path of a ray
 // does not change, so it is worked out once, into a map, and each picture only turns the disk.
 (() => {
-// data-look on the script: "front" puts the hole beside the title and lets it shine, "ember" makes its ring red.
-const look = document.currentScript ? document.currentScript.dataset.look : '', front = look === 'front';
+// On the front page (data-look="front") it has the colours of all the apps and stands behind the name.
+// On the page of a project it shines in the colour of that project, which is --main of the body.
+const front = document.currentScript.dataset.look === 'front';
+const own = (getComputedStyle(document.body).getPropertyValue('--main').trim().match(/^#([0-9a-f]{6})$/i) || [])[1];
+const light = own && !front && own.toLowerCase() !== 'eef3fa' ? [0, 2, 4].map(i => (parseInt(own.slice(i, i + 2), 16) / 255) ** 1.7 * 1.3 + .03) : null;
 const VERT = `#version 300 es
 void main(){ vec2 p = vec2((gl_VertexID << 1) & 2, gl_VertexID & 2); gl_Position = vec4(p * 2.0 - 1.0, 0.0, 1.0); }`;
 
@@ -73,12 +76,12 @@ void main(){
   a = hit; b = vec4(third, float(n), fell || n==3 ? 0.0 : stars(dir, dx, dy)); }`;
 
 const SCENE = `${HEAD}
-uniform sampler2D ma, mb, disk; uniform vec2 size, center; uniform float time, radius, roll, sky, hue, ember; out vec4 o;
+uniform sampler2D ma, mb, disk; uniform vec2 size, center; uniform float time, radius, roll, sky, hue, own; uniform vec3 light; out vec4 o;
 // The colours of the apps around the ring, pale, and slowly going round.
 const vec3 HUE[6] = vec3[6](vec3(1.0,.353,.149), vec3(1.0,.769,0.0), vec3(.18,.902,.784), vec3(.22,.659,1.0), vec3(.773,.42,1.0), vec3(1.0,.251,.325));
 vec3 tint(float turn){ float h = fract(turn + time/150.0) * 6.0; int i = int(h) % 6;
   vec3 c = mix(HUE[i], HUE[(i+1)%6], smoothstep(0.0, 1.0, fract(h))) * 1.25;
-  return mix(vec3(1.0), mix(c, vec3(1.35, 0.26, 0.13), ember), hue); }
+  return mix(vec3(1.0), mix(c, light, own), hue); }
 vec4 layer(vec2 p, vec2 s){
   float r = length(p), x = (r - R_IN) / (R_OUT - R_IN), phi = atan(p.y, p.x) / TAU;
   // Derivatives without the seam of the angle, or a line would show in the disk.
@@ -136,13 +139,12 @@ void main(){ vec2 uv = gl_FragCoord.xy / size;
   c += (hash(gl_FragCoord.xy + fract(time)*61.0) - 0.5) / 255.0 * 1.6;
   // On the colour of the page. The shadow is darker than that, and where there is no disk you see into it.
   float pit = smoothstep(1.02, 0.97, ls) * was.a;
-  o = vec4(vec3(0.051, 0.067, 0.082) * (1.0 - 0.72*pit*dark) + c, 1.0); }`;
+  o = vec4(c * (1.0 - 0.72*pit*dark), 1.0); }`;
 
 const canvas = document.createElement('canvas');
 canvas.setAttribute('aria-hidden', 'true');
 canvas.className = 'hole';
-// Behind everything, beside the list of projects, and still while the page moves.
-canvas.style.cssText = 'position:fixed;top:0;left:var(--dh-left,0px);width:calc(100% - var(--dh-left,0px));height:100vh;height:100lvh;z-index:-1;pointer-events:none';
+const hero = document.querySelector('.hero');
 
 function createHole() {
   // No graphics card, no hole: on the processor it would only make the page slow.
@@ -184,7 +186,7 @@ function createHole() {
     gl.viewport(0, 0, w, h);
     gl.useProgram(p);
     Object.entries(textures).forEach(([name, t], i) => { gl.activeTexture(gl.TEXTURE0 + i); gl.bindTexture(gl.TEXTURE_2D, t); gl.uniform1i(at[name], i); });
-    for (const [name, v] of Object.entries({ size: [w, h], ...values })) if (at[name]) Array.isArray(v) ? gl.uniform2f(at[name], v[0], v[1]) : gl.uniform1f(at[name], v);
+    for (const [name, v] of Object.entries({ size: [w, h], ...values })) if (at[name]) Array.isArray(v) ? gl[`uniform${v.length}fv`](at[name], v) : gl.uniform1f(at[name], v);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
 
@@ -219,22 +221,23 @@ function createHole() {
     canvas.width = w; canvas.height = h;
     const q = [Math.ceil(w / 4), Math.ceil(h / 4)], e = [Math.ceil(w / 12), Math.ceil(h / 12)];
     bufs = { w, h, map: target(w, h, 2, gl.RGBA32F, gl.NEAREST), scene: target(w, h), a1: target(...q), a2: target(...q), b1: target(...e), b2: target(...e) };
-    const wide = w > 760, r = front && wide ? Math.min(w / 4.9, h / 3.5) : Math.min(w / 5.6, h / 4.1);
-    view = { center: [w * (!wide ? .56 : front ? .7 : .5), h * (1 - (front ? wide ? .44 : .3 : .47))], radius: r, roll: .3 };
+    // Front page: above the letters, so that the lower half of the ring comes up from behind them.
+    // Other pages: to the right, behind the sentence, and what the page shows first stands before it like a horizon.
+    const wide = w > 800, r = front ? (wide ? Math.min(w / 8.2, h / 4.4) : w / 4.6) : wide ? Math.min(w / 8, 200) : w / 4.4;
+    const x = front ? (wide ? .6 : .56) : wide ? .72 : .7, y = front ? (wide ? Math.max(r * 1.55, h * .345) : h * .25) : wide ? r * 1.25 : r * 1.3;
+    view = { center: [w * x, h - y], radius: r, roll: .3 };
     draw(prog.map, bufs.map, {}, view);
   };
 
-  // Brightest at the top of the page, fainter where there is more to read. More than this, and the small
-  // grey text would fall below a contrast of 4.5 to 1 on the brightest spot of the disk.
-  // On the front page the title has a shade of its own behind it, so there the hole may shine until you scroll.
-  const wanted = () => .135 + (front ? .6 : .04) * Math.max(0, 1 - scrollY / (innerHeight * (front ? .6 : .8)));
+  const wanted = () => front ? .8 : .54; // the sentence of a project lies right on the ring, and has to stay easy to read
+  let seen = true;
 
   const frame = now => {
     fit();
     const step = Math.min(100, now - (last || now)); last = now;
     if (!calm.matches) clock += step / 1000;
     gain = calm.matches ? wanted() : gain + (wanted() - gain) * (1 - Math.exp(-step / 500));
-    const { a1, a2, b1, b2 } = bufs, all = { time: clock, sky: gain * .8, gain, hue: look === 'ember' ? .97 : .72, ember: look === 'ember' ? 1 : 0, dark: 1, ...view };
+    const { a1, a2, b1, b2 } = bufs, all = { time: clock, sky: gain * .8, gain, hue: light ? .94 : .72, own: light ? 1 : 0, light: light || [1, 1, 1], dark: 1, ...view };
     draw(prog.scene, bufs.scene, { ma: bufs.map.tex[0], mb: bufs.map.tex[1], disk }, all);
     draw(prog.blur, a1, { src: bufs.scene.tex[0] }, { dir: [1 / a1.w, 0], cutoff: .35 });
     draw(prog.blur, a2, { src: a1.tex[0] }, { dir: [0, 1 / a1.h], cutoff: 0 });
@@ -244,19 +247,20 @@ function createHole() {
     if (!calm.matches) next();
   };
 
-  // The disk turns slowly: 30 pictures a second are enough, and none while the page is not seen.
+  // The disk turns slowly: 30 pictures a second are enough, and none while the name is out of sight.
   function next() {
-    if (timer || document.hidden || gl.isContextLost()) return;
+    if (timer || !seen || document.hidden || gl.isContextLost()) return;
     timer = setTimeout(() => requestAnimationFrame(now => { timer = 0; frame(now); }), Math.max(0, 30 - (performance.now() - last)));
   }
 
-  document.body.prepend(canvas);
+  hero.prepend(canvas);
   build();
   canvas.addEventListener('webglcontextlost', e => e.preventDefault());
   canvas.addEventListener('webglcontextrestored', () => { build(); next(); });
   document.addEventListener('visibilitychange', () => { last = 0; next(); });
   addEventListener('scroll', () => { if (calm.matches) next(); }, { passive: true });
   calm.addEventListener('change', next);
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; last = 0; next(); }).observe(hero);
   new ResizeObserver(next).observe(canvas);
   next();
 }
